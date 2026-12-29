@@ -2,23 +2,29 @@
 
 Ứng dụng học từ vựng tiếng Anh bằng flashcard, dùng HTML/CSS/JavaScript và lưu tiến độ trong `localStorage` của trình duyệt.
 
-## Tính năng mới
+## Tính năng
 
-- **Flashcard ngược Việt → Anh:** nhấn nút ở đầu trang học để đổi giữa `EN → 🇻🇳` và `🇻🇳 → EN`. Chế độ được lưu trong trình duyệt và có thể cài mặc định trong trang Hồ sơ.
-- **Hai bộ CSV mới:** `Phrasal_Verbs.csv` gồm 61 cụm động từ và `Noun_Phrases.csv` gồm 59 cụm danh từ. Mỗi CSV dùng cùng cấu trúc cột mà ứng dụng đang nhận diện: `Từ vựng`, `Phiên âm`, `Nghĩa`, `Loại từ`, `Ví dụ`, `Ghi chú`.
-- **100 từ mỗi ngày:** nếu chưa học một bộ từ/chủ đề cụ thể, trang học chọn tối đa 100 từ khác nhau từ các bộ dữ liệu đã nạp. Danh sách được xáo trộn theo ngày địa phương nên ổn định trong cùng ngày và thay đổi sang ngày mới.
-- **Giữ dữ liệu gốc:** ba bộ từ ban đầu và phần theo dõi tiến độ học vẫn được giữ lại. Bản `index.html` trước nâng cấp nằm trong `backup/index.before-upgrade.html`.
+- **Chọn chủ đề ngay trên màn hình học:** nút 📚 Chủ đề mở bảng lựa chọn bộ từ, hiển thị số lượng từ và tiến độ đã xem.
+- **Các chế độ học:** 100 từ tổng hợp mỗi ngày; từ vựng tổng quát; từ vựng cơ bản cho mục tiêu dưới 65; từ vựng nâng cao cho mục tiêu từ 65 trở lên; cụm động từ; cụm danh từ.
+- **Theo dõi riêng từng bộ:** tiến độ được lưu theo tên CSV gốc, giúp giữ tương thích với dữ liệu tiến độ đã lưu ở phiên bản trước.
+- **Flashcard ngược Việt → Anh:** đổi giữa `EN → 🇻🇳` và `🇻🇳 → EN`.
+- **Import CSV:** kéo thả hoặc chọn nhiều file CSV có cùng cấu trúc cột như `Từ vựng`, `Phiên âm`, `Nghĩa`, `Loại từ`, `Ví dụ`, `Ghi chú`. Có thể thêm cột `Chủ đề` để xuất hiện thêm các lựa chọn chủ đề.
+- **Từ điển SQLite cục bộ:** có thể chọn file `.db/.sqlite` để bổ sung thông tin từ khi import CSV.
+- **Giữ dữ liệu gốc:** tiến độ học và các từ đang lưu trong trình duyệt không bị xóa khi sắp xếp lại file.
 
 ## Cấu trúc thư mục
 
 ```text
-webHocTiengAnh_nangcap/
+webHocTiengAnh/
 ├── index.html
-├── Advanced_Vocab_-_Designed_for_targets_65_and_above_2026-09-26.csv
-├── Basic_Vocab_-_Recommended_for_targets_below_65_2026-09-26.csv
-├── Vocab_-_General_Vocab_-_Suitable_for_all_target_scores_2026-09-26.csv
-├── Phrasal_Verbs.csv
-├── Noun_Phrases.csv
+├── data/
+│   ├── vocabulary-levels/
+│   │   ├── Vocab_-_General_Vocab_-_Suitable_for_all_target_scores_2026-09-26.csv
+│   │   ├── Basic_Vocab_-_Recommended_for_targets_below_65_2026-09-26.csv
+│   │   └── Advanced_Vocab_-_Designed_for_targets_65_and_above_2026-09-26.csv
+│   └── phrases/
+│       ├── Phrasal_Verbs.csv
+│       └── Noun_Phrases.csv
 ├── run_hocTiengAnh.bat
 ├── init
 ├── README.md
@@ -28,29 +34,13 @@ webHocTiengAnh_nangcap/
 
 ## Chạy trên Windows
 
-1. Giải nén toàn bộ ZIP vào một thư mục.
+1. Đảm bảo toàn bộ thư mục và file được giữ nguyên cấu trúc.
 2. Cài Python 3 nếu máy chưa có.
 3. Nhấn đúp `run_hocTiengAnh.bat`. Trình duyệt sẽ mở `http://127.0.0.1:8000/index.html`.
-4. Để dừng máy chủ, đóng cửa sổ dòng lệnh **English Vocab server**.
+4. Để dừng máy chủ, đóng cửa sổ terminal đang chạy server.
 
-Không mở trực tiếp bằng `file://`: trình duyệt có thể chặn `fetch()` đọc các CSV cùng thư mục.
+Có thể mở website qua GitHub Pages hoặc một máy chủ HTTP/HTTPS để ứng dụng tự nạp các file CSV mặc định. Nếu mở trực tiếp bằng `file://`, trình duyệt sẽ chặn việc tự tải CSV.
 
-## Chạy thủ công
+## Ghi chú dữ liệu
 
-Mở Terminal/PowerShell tại thư mục project và chạy:
-
-```bash
-python -m http.server 8000 --bind 127.0.0.1
-```
-
-Sau đó truy cập `http://127.0.0.1:8000/index.html`.
-
-## Đẩy lên GitHub Pages
-
-Commit `index.html`, cả **năm CSV**, và các file bạn muốn giữ lại lên cùng thư mục gốc của repository. Các bộ CSV phải giữ nguyên tên vì ứng dụng dùng tên file để tự nạp dữ liệu.
-
-## Ghi chú
-
-- Phiên bản vẫn chạy hoàn toàn phía trình duyệt, không cần backend.
-- Tiến độ và chế độ flashcard được lưu theo địa chỉ website trong `localStorage`. Khi đổi từ địa chỉ website khác sang localhost hoặc ngược lại, dữ liệu trình duyệt không tự chuyển theo.
-- Việc kiểm tra kèm theo gói này gồm kiểm tra cú pháp JavaScript bằng Node.js, cấu trúc/số lượng hàng CSV và logic chọn danh sách 100 từ ổn định theo ngày. Chưa có kiểm thử giao diện tự động trên mọi trình duyệt/thiết bị.
+Tên file gốc vẫn được dùng làm mã nguồn trong dữ liệu học, trong khi đường dẫn tải file được chuyển sang các thư mục tương ứng. Vì vậy, danh sách từ đã học, yêu thích và tiến độ theo bộ từ không bị đổi khóa chỉ vì sắp xếp thư mục.

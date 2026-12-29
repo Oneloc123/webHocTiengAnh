@@ -414,6 +414,39 @@ input,select,textarea{font-family:inherit;font-size:16px;}
 .sheet .s-row span:first-child{color:var(--muted);}
 .sheet .s-row span:last-child{font-weight:600;text-align:right;}
 
+/* ============ TOPIC PICKER ============ */
+.topic-open-btn{
+  position:absolute;left:12px;top:calc(env(safe-area-inset-top,0px) + 10px);
+  z-index:2;padding:6px 10px;border-radius:20px;
+  background:rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.2);
+  color:#fff;font-size:12px;font-weight:750;backdrop-filter:blur(8px);
+  -webkit-backdrop-filter:blur(8px);max-width:42vw;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;
+}
+.topic-intro{font-size:13px;color:var(--muted);line-height:1.5;margin:4px 0 14px;}
+.topic-daily{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;
+  text-align:left;padding:14px;border-radius:14px;margin:12px 0 18px;
+  background:linear-gradient(120deg,rgba(37,244,238,.12),rgba(254,44,85,.14));
+  border:1px solid var(--border);font-weight:800;
+}
+.topic-daily small{display:block;font-weight:500;color:var(--muted);margin-top:4px;line-height:1.4;}
+.topic-group-title{font-size:12px;color:var(--muted);font-weight:800;text-transform:uppercase;letter-spacing:.7px;margin:18px 0 9px;}
+.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}
+.topic-card{
+  display:flex;flex-direction:column;align-items:flex-start;gap:7px;min-width:0;
+  text-align:left;padding:13px 12px;border:1px solid var(--border);border-radius:14px;
+  background:var(--card);color:var(--text);transition:transform .12s,border-color .15s;
+}
+.topic-card:active{transform:scale(.98);}
+.topic-card.active{border-color:var(--primary);box-shadow:inset 0 0 0 1px var(--primary);}
+.topic-card-top{display:flex;align-items:center;gap:8px;width:100%;}
+.topic-emoji{font-size:22px;flex-shrink:0;}
+.topic-card-title{font-size:13px;font-weight:800;line-height:1.35;overflow-wrap:anywhere;}
+.topic-card-desc{font-size:11.5px;color:var(--muted);line-height:1.4;}
+.topic-card-meta{font-size:11px;font-weight:700;color:var(--primary);margin-top:auto;padding-top:3px;}
+.topic-empty{font-size:13px;color:var(--muted);padding:12px 0;line-height:1.5;}
+@media(max-width:360px){.topic-grid{grid-template-columns:1fr;}.topic-open-btn{font-size:11px;padding:6px 8px;}}
+
 /* ============ TOAST ============ */
 #toast{
   position:fixed;left:50%;bottom:calc(var(--nav-h) + env(safe-area-inset-bottom,0px) + 26px);
@@ -810,6 +843,87 @@ function closeSheet(ov){
 }
 
 /* ==================================================================
+   TOPIC PICKER — chọn nhanh một bộ CSV hoặc chủ đề tự import
+================================================================== */
+const SOURCE_CATALOG=[
+  {file:'Vocab_-_General_Vocab_-_Suitable_for_all_target_scores_2026-09-26.csv',path:'data/vocabulary-levels/Vocab_-_General_Vocab_-_Suitable_for_all_target_scores_2026-09-26.csv',label:'Từ vựng tổng quát',icon:'🌐',description:'Nền tảng phù hợp mọi mục tiêu',group:'levels'},
+  {file:'Basic_Vocab_-_Recommended_for_targets_below_65_2026-09-26.csv',path:'data/vocabulary-levels/Basic_Vocab_-_Recommended_for_targets_below_65_2026-09-26.csv',label:'Từ vựng cơ bản',icon:'🌱',description:'Dành cho mục tiêu dưới 65 điểm',group:'levels'},
+  {file:'Advanced_Vocab_-_Designed_for_targets_65_and_above_2026-09-26.csv',path:'data/vocabulary-levels/Advanced_Vocab_-_Designed_for_targets_65_and_above_2026-09-26.csv',label:'Từ vựng nâng cao',icon:'🚀',description:'Dành cho mục tiêu từ 65 điểm trở lên',group:'levels'},
+  {file:'Phrasal_Verbs.csv',path:'data/phrases/Phrasal_Verbs.csv',label:'Cụm động từ',icon:'🔗',description:'Phrasal verbs thường gặp',group:'phrases'},
+  {file:'Noun_Phrases.csv',path:'data/phrases/Noun_Phrases.csv',label:'Cụm danh từ',icon:'🧩',description:'Cụm danh từ và cách dùng',group:'phrases'}
+];
+function sourceLabel(name){
+  const item=SOURCE_CATALOG.find(x=>x.file===name);
+  if(item) return item.label;
+  return String(name||'').replace(/\.csv$/i,'').replace(/[_-]+/g,' ').trim();
+}
+function chooseSourceTopic(name){
+  const pool=getSourcePool(name);
+  if(!pool.length){toast('Bộ từ này chưa được nạp. Hãy tải lại trang và thử lại.');return;}
+  buildLearnQueue(pool,{source:name,freshStart:true});
+  const ov=document.querySelector('.sheet-overlay');
+  if(ov) closeSheet(ov);
+  goto('learn');
+  toast('📚 '+sourceLabel(name)+' · '+pool.length.toLocaleString('vi-VN')+' từ');
+}
+function chooseNamedTopic(name){
+  const pool=getTopicPool(name);
+  if(!pool.length){toast('Chủ đề hiện không có từ vựng.');return;}
+  buildLearnQueue(pool,{topic:name,freshStart:true});
+  const ov=document.querySelector('.sheet-overlay');
+  if(ov) closeSheet(ov);
+  goto('learn');
+  toast('🏷 '+name+' · '+pool.length.toLocaleString('vi-VN')+' từ');
+}
+function chooseDailyPool(){
+  const pool=getDailyRandomWords(100);
+  if(!pool.length){toast('Chưa có dữ liệu từ vựng để học.');return;}
+  buildLearnQueue(pool,{freshStart:true});
+  const ov=document.querySelector('.sheet-overlay');
+  if(ov) closeSheet(ov);
+  goto('learn');
+  toast('✨ Đã chọn 100 từ tổng hợp hôm nay');
+}
+function openTopicPicker(){
+  const sourceCards=SOURCE_CATALOG.map(item=>{
+    const total=getSourcePool(item.file).length;
+    const prog=total?getSourceProgress(item.file):{viewed:0,pct:0};
+    return {...item,total,viewed:prog.viewed||0,pct:prog.pct||0,active:currentSource===item.file};
+  });
+  const topicPools={};
+  DB.words.forEach(w=>{if(w.topic)(topicPools[w.topic]=topicPools[w.topic]||[]).push(w);});
+  const customTopics=Object.keys(topicPools).sort((a,b)=>topicPools[b].length-topicPools[a].length);
+  const card=item=>`
+    <button class="topic-card ${item.active?'active':''}" type="button" data-source="${esc(item.file)}">
+      <div class="topic-card-top"><span class="topic-emoji">${item.icon}</span><span class="topic-card-title">${esc(item.label)}</span></div>
+      <div class="topic-card-desc">${esc(item.description)}</div>
+      <div class="topic-card-meta">${item.total.toLocaleString('vi-VN')} từ · đã xem ${item.pct}%</div>
+    </button>`;
+  const ov=openSheet(`
+    <div class="topic-picker">
+      <h3>📚 Chọn chủ đề học</h3>
+      <div class="topic-intro">Chọn một bộ từ để học riêng, theo dõi tiến độ từng bộ và có thể đổi chủ đề bất cứ lúc nào.</div>
+      <button class="topic-daily" id="topicDailyBtn" type="button">
+        <span>✨ 100 từ tổng hợp hôm nay<small>Luyện tập ngẫu nhiên từ các bộ đã nạp</small></span><span>→</span>
+      </button>
+      <div class="topic-group-title">Từ vựng theo trình độ</div>
+      <div class="topic-grid">${sourceCards.filter(x=>x.group==='levels'&&x.total>0).map(card).join('')||'<div class="topic-empty">Đang nạp các bộ từ vựng…</div>'}</div>
+      <div class="topic-group-title">Chủ đề theo loại cụm từ</div>
+      <div class="topic-grid">${sourceCards.filter(x=>x.group==='phrases'&&x.total>0).map(card).join('')||'<div class="topic-empty">Đang nạp các bộ cụm từ…</div>'}</div>
+      ${customTopics.length?`<div class="topic-group-title">Chủ đề từ CSV đã nhập</div>
+      <div class="topic-grid">${customTopics.map(name=>`
+        <button class="topic-card ${currentTopic===name?'active':''}" type="button" data-named-topic="${esc(name)}">
+          <div class="topic-card-top"><span class="topic-emoji">🏷️</span><span class="topic-card-title">${esc(name)}</span></div>
+          <div class="topic-card-desc">Chủ đề trong dữ liệu CSV đã nạp</div>
+          <div class="topic-card-meta">${topicPools[name].length.toLocaleString('vi-VN')} từ</div>
+        </button>`).join('')}</div>`:''}
+    </div>`);
+  ov.querySelector('#topicDailyBtn').onclick=chooseDailyPool;
+  ov.querySelectorAll('[data-source]').forEach(btn=>btn.addEventListener('click',()=>chooseSourceTopic(btn.dataset.source)));
+  ov.querySelectorAll('[data-named-topic]').forEach(btn=>btn.addEventListener('click',()=>chooseNamedTopic(btn.dataset.namedTopic)));
+}
+
+/* ==================================================================
    ROUTER
 ================================================================== */
 let CURRENT_PAGE='learn';
@@ -939,6 +1053,7 @@ function renderFeedPage(c){
 
   c.innerHTML=`
     <div class="feed-head">
+      <button class="topic-open-btn" id="topicPickerBtn" type="button">📚 ${esc(currentTopic||(currentSource?sourceLabel(currentSource):'Chủ đề'))}</button>
       <div class="feed-tabs">
         <button class="ftab active" data-f="learning">📖 Đang học</button>
         <button class="ftab ${reverseCards?'active':''}" id="reverseModeBtn" type="button">${reverseCards?'🇻🇳 → EN':'EN → 🇻🇳'}</button>
@@ -994,6 +1109,9 @@ function renderFeedPage(c){
     _resumeToast=null;
     setTimeout(()=>toast(msg),350);
   }
+
+  const topicPickerBtn=c.querySelector('#topicPickerBtn');
+  if(topicPickerBtn) topicPickerBtn.onclick=openTopicPicker;
 
   c.querySelector('#streakBtn').onclick=()=>{
     toast(`🔥 Chuỗi ${DB.streak.count||0} ngày · Hôm nay ôn ${counts().dueToday} từ`);
@@ -1516,7 +1634,7 @@ function renderProfile(c){
           const hasResume = lastIdx>0 && lastIdx<total;
           return `<div class="src-item">
             <div style="flex:1;min-width:130px;">
-              <div class="src-name">${esc(name)}</div>
+              <div class="src-name">${esc(sourceLabel(name))}</div>
               <div class="src-meta">${total} từ · đã xem ${viewed} (${pct}%)${hasResume?` · 📍 ${lastIdx+1}/${total}`:''}</div>
             </div>
             <div class="src-actions">
@@ -2113,15 +2231,9 @@ function handleFiles(files){
 /* ==================================================================
    AUTO LOAD CÁC CSV CÙNG THƯ MỤC
    Tương thích GitHub Pages và các máy chủ HTTP/HTTPS.
-   Đặt index.html và các CSV mặc định trong cùng thư mục trên repository.
+   Các bộ CSV được sắp theo thư mục chủ đề bên trong data/.
 ================================================================== */
-const DEFAULT_CSV_FILES=[
-  'Advanced_Vocab_-_Designed_for_targets_65_and_above_2026-09-26.csv',
-  'Basic_Vocab_-_Recommended_for_targets_below_65_2026-09-26.csv',
-  'Vocab_-_General_Vocab_-_Suitable_for_all_target_scores_2026-09-26.csv',
-  'Phrasal_Verbs.csv',
-  'Noun_Phrases.csv'
-];
+const DEFAULT_CSV_FILES=SOURCE_CATALOG.map(item=>({path:item.path,filename:item.file}));
 let defaultCSVLoadStarted=false;
 
 async function loadDefaultCSVsOnStart(){
@@ -2133,18 +2245,19 @@ async function loadDefaultCSVsOnStart(){
     return;
   }
 
-  const results=await Promise.allSettled(DEFAULT_CSV_FILES.map(async filename=>{
-    const url=new URL(filename,window.location.href);
+  const results=await Promise.allSettled(DEFAULT_CSV_FILES.map(async item=>{
+    const url=new URL(item.path,window.location.href);
     const response=await fetch(url.href,{cache:'no-store'});
-    if(!response.ok) throw new Error(filename+' (HTTP '+response.status+')');
+    if(!response.ok) throw new Error(item.path+' (HTTP '+response.status+')');
     const content=await response.text();
-    const imported=importCSVText(content,filename,{automatic:true,silent:true,render:false});
-    if(!imported.ok) throw new Error(imported.error||('Không đọc được '+filename));
+    /* Giữ tên file gốc làm khoá nguồn để không mất tiến độ học đã lưu từ bản cũ. */
+    const imported=importCSVText(content,item.filename,{automatic:true,silent:true,render:false});
+    if(!imported.ok) throw new Error(imported.error||('Không đọc được '+item.filename));
     return imported;
   }));
 
   const loaded=results.filter(r=>r.status==='fulfilled').map(r=>r.value);
-  const failed=results.map((r,i)=>r.status==='rejected'?DEFAULT_CSV_FILES[i]+': '+(r.reason&&r.reason.message||'lỗi không xác định'):null).filter(Boolean);
+  const failed=results.map((r,i)=>r.status==='rejected'?DEFAULT_CSV_FILES[i].path+': '+(r.reason&&r.reason.message||'lỗi không xác định'):null).filter(Boolean);
 
   if(loaded.length){
     /* Bỏ dữ liệu DEMO cũ nếu có; không thay đổi trạng thái học của các từ đã nhập từ CSV. */
@@ -2173,7 +2286,7 @@ async function loadDefaultCSVsOnStart(){
   if(DB.words.length===0 && location.protocol!=='file:') loadDemoIfEmpty();
   render();
   console.error('Không thể tự động nạp bộ CSV:',failed);
-  console.info('GitHub Pages: xác nhận các CSV mặc định đã được commit cùng thư mục với trang HTML và giữ nguyên tên file.');
+  console.info('GitHub Pages: xác nhận các CSV mặc định đã được commit trong thư mục data/ và giữ nguyên tên file.');
   toast('⚠ Không tự nạp được CSV. Hãy kiểm tra các file CSV mặc định cùng thư mục với index.html và thử tải lại trang.');
 }
 
