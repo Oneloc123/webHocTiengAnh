@@ -472,6 +472,26 @@ input,select,textarea{font-family:inherit;font-size:16px;}
 .irregular-form span{font-size:10px;color:rgba(255,255,255,.64);line-height:1.35;text-align:center;}
 .irregular-form strong{font-size:clamp(17px,4.8vw,24px);line-height:1.2;overflow-wrap:anywhere;text-align:center;}
 .irregular-note{max-width:340px;text-align:center;line-height:1.45;}
+
+/* ============ WORD FAMILY FORMS FROM CSV COLUMNS ============ */
+.word-family{width:100%;box-sizing:border-box;line-height:1.35;}
+.word-family-card{max-width:340px;margin-top:7px;text-align:left;}
+.wf-title{font-size:11px;font-weight:800;letter-spacing:.2px;margin:2px 0 5px;}
+.wf-row{display:grid;grid-template-columns:62px minmax(0,1fr);gap:7px;align-items:start;padding:4px 0;border-top:1px solid rgba(255,255,255,.13);}
+.wf-label{font-size:10px;font-weight:750;color:rgba(255,255,255,.68);padding-top:2px;}
+.wf-items{display:flex;flex-wrap:wrap;gap:4px;min-width:0;}
+.wf-item{display:inline-block;max-width:100%;font-size:10.5px;line-height:1.4;overflow-wrap:anywhere;color:rgba(255,255,255,.96);background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.13);border-radius:7px;padding:3px 6px;}
+.word-family-sheet{margin:12px 0;padding:10px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+.word-family-sheet .wf-title{font-size:12px;color:var(--text);margin-bottom:7px;}
+.word-family-sheet .wf-row{grid-template-columns:75px minmax(0,1fr);border-color:var(--border);padding:7px 0;}
+.word-family-sheet .wf-label{font-size:11px;color:var(--muted);}
+.word-family-sheet .wf-item{font-size:11px;color:var(--text);background:var(--card);border-color:var(--border);}
+.word-family-list{margin-top:6px;}
+.word-family-list .wf-title{font-size:10px;color:var(--muted);}
+.word-family-list .wf-row{grid-template-columns:55px minmax(0,1fr);gap:5px;border:0;padding:2px 0;}
+.word-family-list .wf-label{font-size:9px;color:var(--muted);}
+.word-family-list .wf-items{gap:3px;}
+.word-family-list .wf-item{font-size:9.5px;padding:2px 5px;color:var(--text);background:var(--surface);border-color:var(--border);}
 </style>
 </head>
 <body>
@@ -569,7 +589,11 @@ const FIELD_ALIASES={
   pos:['loại từ','part of speech','pos','type'],
   example:['ví dụ','example','sentence'],
   note:['ghi chú','note','notes'],
-  topic:['chủ đề','topic','category','theme','subject']
+  topic:['chủ đề','topic','category','theme','subject'],
+  nounForm:['danh từ','noun form','noun forms','noun variants'],
+  adjectiveForm:['tính từ','adjective form','adjective forms','adjective variants'],
+  verbForm:['động từ','verb form','verb forms','verb variants'],
+  adverbForm:['trạng từ','adverb form','adverb forms','adverb variants']
 };
 function detectMapping(headers){
   const map={};
@@ -607,6 +631,12 @@ function mergeWords(newWords){
       existing.example=nw.example||existing.example;
       existing.note=nw.note||existing.note;
       existing.topic=nw.topic||existing.topic;
+      if(nw.wordForms){
+        existing.wordForms=existing.wordForms||{};
+        ['noun','adjective','verb','adverb'].forEach(form=>{
+          if(nw.wordForms[form]) existing.wordForms[form]=nw.wordForms[form];
+        });
+      }
       merged++;
     } else { DB.words.push(nw); added++; }
   });
@@ -1016,6 +1046,26 @@ function prepareIrregularVerbPool(data){
   return pool;
 }
 
+function wordFamilyHTML(w,mode='card'){
+  const forms=w.wordForms||{};
+  const columns=[
+    ['Danh từ',forms.noun],
+    ['Tính từ',forms.adjective],
+    ['Động từ',forms.verb],
+    ['Trạng từ',forms.adverb]
+  ];
+  const rows=columns.map(([label,raw])=>{
+    const items=String(raw||'').split(/;\\s*/).map(x=>x.trim()).filter(Boolean);
+    if(!items.length)return '';
+    return '<div class="wf-row"><div class="wf-label">'+esc(label)+'</div><div class="wf-items">'+
+      items.map(item=>'<span class="wf-item">'+esc(item)+'</span>').join('')+
+      '</div></div>';
+  }).filter(Boolean);
+  if(!rows.length)return '';
+  return '<div class="word-family word-family-'+(mode==='sheet'?'sheet':mode==='list'?'list':'card')+'">'+
+    '<div class="wf-title">🔤 Họ từ</div>'+rows.join('')+'</div>';
+}
+
 function regularWordBackHTML(w){
   let out='';
   if(reverseCards){
@@ -1025,6 +1075,7 @@ function regularWordBackHTML(w){
   }else{
     out+='<div class="meaning">'+esc(w.meaning)+'</div>';
   }
+  out+=wordFamilyHTML(w,'card');
   if(w.partOfSpeech) out+='<div class="pos">'+esc(w.partOfSpeech)+'</div>';
   if(w.example) out+='<div class="example">“'+esc(w.example)+'”</div>';
   if(w.note) out+='<div class="note">📝 '+esc(w.note)+'</div>';
@@ -1359,6 +1410,7 @@ function showWordSheet(w){
     <div class="s-ipa">${esc(w.pronunciation||'')}</div>
     ${w.type==='irregular-verb'&&w.verbForms?`<div class="s-row"><span>V1 · Nguyên mẫu</span><span>${esc(w.verbForms.base)}</span></div><div class="s-row"><span>V2 · Quá khứ đơn</span><span>${esc(w.verbForms.past)}</span></div><div class="s-row"><span>V3 · Quá khứ phân từ</span><span>${esc(w.verbForms.participle)}</span></div>`:''}
     <div class="s-row"><span>Nghĩa</span><span>${esc(w.meaning)}</span></div>
+    ${wordFamilyHTML(w,'sheet')}
     ${w.partOfSpeech?`<div class="s-row"><span>Loại từ</span><span>${esc(w.partOfSpeech)}</span></div>`:''}
     ${w.example?`<div class="s-row"><span>Ví dụ</span><span style="font-style:italic;font-weight:400">${esc(w.example)}</span></div>`:''}
     ${w.note?`<div class="s-row"><span>Ghi chú</span><span>${esc(w.note)}</span></div>`:''}
@@ -1390,6 +1442,7 @@ function wordRowHTML(w){
       <div class="wr-word">${esc(w.word)}${w.favorite?' <span class="star">⭐</span>':''}</div>
       ${w.pronunciation?`<div class="wr-ipa">${esc(w.pronunciation)}</div>`:''}
       <div class="wr-meaning">${esc(w.meaning)}</div>
+      ${wordFamilyHTML(w,'list')}
     </div>
     <div class="wr-right">
       <span class="dot dot-${w.status}"></span>
@@ -2307,6 +2360,12 @@ function importCSVText(text,filename,options={}){
       example: map.example!==undefined?String(r[map.example]||'').trim():'',
       note: map.note!==undefined?String(r[map.note]||'').trim():'',
       topic: map.topic!==undefined?String(r[map.topic]||'').trim():'',
+      wordForms:{
+        noun:map.nounForm!==undefined?String(r[map.nounForm]||'').trim():'',
+        adjective:map.adjectiveForm!==undefined?String(r[map.adjectiveForm]||'').trim():'',
+        verb:map.verbForm!==undefined?String(r[map.verbForm]||'').trim():'',
+        adverb:map.adverbForm!==undefined?String(r[map.adverbForm]||'').trim():''
+      },
       sourceFile:filename
     });
   }).filter(Boolean);
