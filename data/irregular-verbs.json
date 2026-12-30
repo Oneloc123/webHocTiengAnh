@@ -1,0 +1,1751 @@
+{
+  "schemaVersion": 1,
+  "title": "Động từ bất quy tắc tiếng Anh",
+  "description": "Bộ dữ liệu riêng V1 (nguyên mẫu), V2 (quá khứ đơn), V3 (quá khứ phân từ), nghĩa tiếng Việt và lưu ý cách dùng.",
+  "type": "irregular-verb-set",
+  "count": 192,
+  "forms": [
+    {
+      "key": "base",
+      "label": "V1 · Nguyên mẫu"
+    },
+    {
+      "key": "past",
+      "label": "V2 · Quá khứ đơn"
+    },
+    {
+      "key": "participle",
+      "label": "V3 · Quá khứ phân từ"
+    }
+  ],
+  "verbs": [
+    {
+      "id": "irregular-001",
+      "type": "irregular-verb",
+      "base": "abide",
+      "past": "abode/abided",
+      "participle": "abode/abided",
+      "meaning": "tuân thủ; chịu đựng",
+      "note": ""
+    },
+    {
+      "id": "irregular-002",
+      "type": "irregular-verb",
+      "base": "arise",
+      "past": "arose",
+      "participle": "arisen",
+      "meaning": "phát sinh; trỗi dậy",
+      "note": ""
+    },
+    {
+      "id": "irregular-003",
+      "type": "irregular-verb",
+      "base": "awake",
+      "past": "awoke/awakened",
+      "participle": "awoken/awakened",
+      "meaning": "thức dậy",
+      "note": ""
+    },
+    {
+      "id": "irregular-004",
+      "type": "irregular-verb",
+      "base": "be",
+      "past": "was/were",
+      "participle": "been",
+      "meaning": "là; thì; ở",
+      "note": ""
+    },
+    {
+      "id": "irregular-005",
+      "type": "irregular-verb",
+      "base": "bear",
+      "past": "bore",
+      "participle": "borne/born",
+      "meaning": "chịu đựng; mang; sinh ra",
+      "note": "Born thường dùng khi nói về việc được sinh ra; borne dùng ở các nghĩa khác."
+    },
+    {
+      "id": "irregular-006",
+      "type": "irregular-verb",
+      "base": "beat",
+      "past": "beat",
+      "participle": "beaten",
+      "meaning": "đánh; đánh bại",
+      "note": ""
+    },
+    {
+      "id": "irregular-007",
+      "type": "irregular-verb",
+      "base": "become",
+      "past": "became",
+      "participle": "become",
+      "meaning": "trở thành",
+      "note": ""
+    },
+    {
+      "id": "irregular-008",
+      "type": "irregular-verb",
+      "base": "befall",
+      "past": "befell",
+      "participle": "befallen",
+      "meaning": "xảy đến; giáng xuống",
+      "note": ""
+    },
+    {
+      "id": "irregular-009",
+      "type": "irregular-verb",
+      "base": "begin",
+      "past": "began",
+      "participle": "begun",
+      "meaning": "bắt đầu",
+      "note": ""
+    },
+    {
+      "id": "irregular-010",
+      "type": "irregular-verb",
+      "base": "bend",
+      "past": "bent",
+      "participle": "bent",
+      "meaning": "uốn cong; cúi",
+      "note": ""
+    },
+    {
+      "id": "irregular-011",
+      "type": "irregular-verb",
+      "base": "bet",
+      "past": "bet/betted",
+      "participle": "bet/betted",
+      "meaning": "đặt cược",
+      "note": ""
+    },
+    {
+      "id": "irregular-012",
+      "type": "irregular-verb",
+      "base": "bid",
+      "past": "bid/bade",
+      "participle": "bid/bidden",
+      "meaning": "đưa giá; ra lệnh",
+      "note": "Dạng phụ thuộc nghĩa và cách dùng."
+    },
+    {
+      "id": "irregular-013",
+      "type": "irregular-verb",
+      "base": "bind",
+      "past": "bound",
+      "participle": "bound",
+      "meaning": "buộc; trói",
+      "note": ""
+    },
+    {
+      "id": "irregular-014",
+      "type": "irregular-verb",
+      "base": "bite",
+      "past": "bit",
+      "participle": "bitten",
+      "meaning": "cắn",
+      "note": ""
+    },
+    {
+      "id": "irregular-015",
+      "type": "irregular-verb",
+      "base": "bleed",
+      "past": "bled",
+      "participle": "bled",
+      "meaning": "chảy máu",
+      "note": ""
+    },
+    {
+      "id": "irregular-016",
+      "type": "irregular-verb",
+      "base": "blow",
+      "past": "blew",
+      "participle": "blown",
+      "meaning": "thổi",
+      "note": ""
+    },
+    {
+      "id": "irregular-017",
+      "type": "irregular-verb",
+      "base": "break",
+      "past": "broke",
+      "participle": "broken",
+      "meaning": "làm vỡ; phá vỡ",
+      "note": ""
+    },
+    {
+      "id": "irregular-018",
+      "type": "irregular-verb",
+      "base": "breed",
+      "past": "bred",
+      "participle": "bred",
+      "meaning": "nuôi; sinh sản",
+      "note": ""
+    },
+    {
+      "id": "irregular-019",
+      "type": "irregular-verb",
+      "base": "bring",
+      "past": "brought",
+      "participle": "brought",
+      "meaning": "mang đến",
+      "note": ""
+    },
+    {
+      "id": "irregular-020",
+      "type": "irregular-verb",
+      "base": "broadcast",
+      "past": "broadcast/broadcasted",
+      "participle": "broadcast/broadcasted",
+      "meaning": "phát sóng",
+      "note": ""
+    },
+    {
+      "id": "irregular-021",
+      "type": "irregular-verb",
+      "base": "build",
+      "past": "built",
+      "participle": "built",
+      "meaning": "xây dựng",
+      "note": ""
+    },
+    {
+      "id": "irregular-022",
+      "type": "irregular-verb",
+      "base": "burn",
+      "past": "burned/burnt",
+      "participle": "burned/burnt",
+      "meaning": "đốt; cháy",
+      "note": ""
+    },
+    {
+      "id": "irregular-023",
+      "type": "irregular-verb",
+      "base": "burst",
+      "past": "burst",
+      "participle": "burst",
+      "meaning": "nổ tung; vỡ òa",
+      "note": ""
+    },
+    {
+      "id": "irregular-024",
+      "type": "irregular-verb",
+      "base": "buy",
+      "past": "bought",
+      "participle": "bought",
+      "meaning": "mua",
+      "note": ""
+    },
+    {
+      "id": "irregular-025",
+      "type": "irregular-verb",
+      "base": "cast",
+      "past": "cast",
+      "participle": "cast",
+      "meaning": "ném; phân vai",
+      "note": ""
+    },
+    {
+      "id": "irregular-026",
+      "type": "irregular-verb",
+      "base": "catch",
+      "past": "caught",
+      "participle": "caught",
+      "meaning": "bắt; đón",
+      "note": ""
+    },
+    {
+      "id": "irregular-027",
+      "type": "irregular-verb",
+      "base": "choose",
+      "past": "chose",
+      "participle": "chosen",
+      "meaning": "chọn",
+      "note": ""
+    },
+    {
+      "id": "irregular-028",
+      "type": "irregular-verb",
+      "base": "cling",
+      "past": "clung",
+      "participle": "clung",
+      "meaning": "bám chặt",
+      "note": ""
+    },
+    {
+      "id": "irregular-029",
+      "type": "irregular-verb",
+      "base": "come",
+      "past": "came",
+      "participle": "come",
+      "meaning": "đến",
+      "note": ""
+    },
+    {
+      "id": "irregular-030",
+      "type": "irregular-verb",
+      "base": "cost",
+      "past": "cost",
+      "participle": "cost",
+      "meaning": "có giá; khiến phải trả giá",
+      "note": ""
+    },
+    {
+      "id": "irregular-031",
+      "type": "irregular-verb",
+      "base": "creep",
+      "past": "crept",
+      "participle": "crept",
+      "meaning": "bò; rón rén",
+      "note": ""
+    },
+    {
+      "id": "irregular-032",
+      "type": "irregular-verb",
+      "base": "cut",
+      "past": "cut",
+      "participle": "cut",
+      "meaning": "cắt",
+      "note": ""
+    },
+    {
+      "id": "irregular-033",
+      "type": "irregular-verb",
+      "base": "deal",
+      "past": "dealt",
+      "participle": "dealt",
+      "meaning": "giải quyết; giao dịch",
+      "note": ""
+    },
+    {
+      "id": "irregular-034",
+      "type": "irregular-verb",
+      "base": "dig",
+      "past": "dug",
+      "participle": "dug",
+      "meaning": "đào",
+      "note": ""
+    },
+    {
+      "id": "irregular-035",
+      "type": "irregular-verb",
+      "base": "do",
+      "past": "did",
+      "participle": "done",
+      "meaning": "làm",
+      "note": ""
+    },
+    {
+      "id": "irregular-036",
+      "type": "irregular-verb",
+      "base": "draw",
+      "past": "drew",
+      "participle": "drawn",
+      "meaning": "vẽ; kéo",
+      "note": ""
+    },
+    {
+      "id": "irregular-037",
+      "type": "irregular-verb",
+      "base": "dream",
+      "past": "dreamed/dreamt",
+      "participle": "dreamed/dreamt",
+      "meaning": "mơ",
+      "note": ""
+    },
+    {
+      "id": "irregular-038",
+      "type": "irregular-verb",
+      "base": "drink",
+      "past": "drank",
+      "participle": "drunk",
+      "meaning": "uống",
+      "note": ""
+    },
+    {
+      "id": "irregular-039",
+      "type": "irregular-verb",
+      "base": "drive",
+      "past": "drove",
+      "participle": "driven",
+      "meaning": "lái xe; thúc đẩy",
+      "note": ""
+    },
+    {
+      "id": "irregular-040",
+      "type": "irregular-verb",
+      "base": "dwell",
+      "past": "dwelt/dwelled",
+      "participle": "dwelt/dwelled",
+      "meaning": "cư trú; suy nghĩ mãi",
+      "note": ""
+    },
+    {
+      "id": "irregular-041",
+      "type": "irregular-verb",
+      "base": "eat",
+      "past": "ate",
+      "participle": "eaten",
+      "meaning": "ăn",
+      "note": ""
+    },
+    {
+      "id": "irregular-042",
+      "type": "irregular-verb",
+      "base": "fall",
+      "past": "fell",
+      "participle": "fallen",
+      "meaning": "ngã; rơi",
+      "note": ""
+    },
+    {
+      "id": "irregular-043",
+      "type": "irregular-verb",
+      "base": "feed",
+      "past": "fed",
+      "participle": "fed",
+      "meaning": "cho ăn; nuôi dưỡng",
+      "note": ""
+    },
+    {
+      "id": "irregular-044",
+      "type": "irregular-verb",
+      "base": "feel",
+      "past": "felt",
+      "participle": "felt",
+      "meaning": "cảm thấy",
+      "note": ""
+    },
+    {
+      "id": "irregular-045",
+      "type": "irregular-verb",
+      "base": "fight",
+      "past": "fought",
+      "participle": "fought",
+      "meaning": "chiến đấu; cãi nhau",
+      "note": ""
+    },
+    {
+      "id": "irregular-046",
+      "type": "irregular-verb",
+      "base": "find",
+      "past": "found",
+      "participle": "found",
+      "meaning": "tìm thấy",
+      "note": ""
+    },
+    {
+      "id": "irregular-047",
+      "type": "irregular-verb",
+      "base": "fit",
+      "past": "fit/fitted",
+      "participle": "fit/fitted",
+      "meaning": "vừa vặn; lắp vào",
+      "note": ""
+    },
+    {
+      "id": "irregular-048",
+      "type": "irregular-verb",
+      "base": "flee",
+      "past": "fled",
+      "participle": "fled",
+      "meaning": "bỏ trốn",
+      "note": ""
+    },
+    {
+      "id": "irregular-049",
+      "type": "irregular-verb",
+      "base": "fling",
+      "past": "flung",
+      "participle": "flung",
+      "meaning": "quăng mạnh",
+      "note": ""
+    },
+    {
+      "id": "irregular-050",
+      "type": "irregular-verb",
+      "base": "fly",
+      "past": "flew",
+      "participle": "flown",
+      "meaning": "bay",
+      "note": ""
+    },
+    {
+      "id": "irregular-051",
+      "type": "irregular-verb",
+      "base": "forbid",
+      "past": "forbade",
+      "participle": "forbidden",
+      "meaning": "cấm",
+      "note": ""
+    },
+    {
+      "id": "irregular-052",
+      "type": "irregular-verb",
+      "base": "forecast",
+      "past": "forecast/forecasted",
+      "participle": "forecast/forecasted",
+      "meaning": "dự báo",
+      "note": ""
+    },
+    {
+      "id": "irregular-053",
+      "type": "irregular-verb",
+      "base": "foresee",
+      "past": "foresaw",
+      "participle": "foreseen",
+      "meaning": "thấy trước; dự đoán",
+      "note": ""
+    },
+    {
+      "id": "irregular-054",
+      "type": "irregular-verb",
+      "base": "forget",
+      "past": "forgot",
+      "participle": "forgotten",
+      "meaning": "quên",
+      "note": ""
+    },
+    {
+      "id": "irregular-055",
+      "type": "irregular-verb",
+      "base": "forgive",
+      "past": "forgave",
+      "participle": "forgiven",
+      "meaning": "tha thứ",
+      "note": ""
+    },
+    {
+      "id": "irregular-056",
+      "type": "irregular-verb",
+      "base": "forsake",
+      "past": "forsook",
+      "participle": "forsaken",
+      "meaning": "từ bỏ",
+      "note": ""
+    },
+    {
+      "id": "irregular-057",
+      "type": "irregular-verb",
+      "base": "freeze",
+      "past": "froze",
+      "participle": "frozen",
+      "meaning": "đóng băng; đông cứng",
+      "note": ""
+    },
+    {
+      "id": "irregular-058",
+      "type": "irregular-verb",
+      "base": "get",
+      "past": "got",
+      "participle": "got/gotten",
+      "meaning": "nhận được; trở nên",
+      "note": "Gotten phổ biến trong tiếng Anh Mỹ; got phổ biến trong tiếng Anh Anh."
+    },
+    {
+      "id": "irregular-059",
+      "type": "irregular-verb",
+      "base": "give",
+      "past": "gave",
+      "participle": "given",
+      "meaning": "đưa; cho",
+      "note": ""
+    },
+    {
+      "id": "irregular-060",
+      "type": "irregular-verb",
+      "base": "go",
+      "past": "went",
+      "participle": "gone",
+      "meaning": "đi",
+      "note": ""
+    },
+    {
+      "id": "irregular-061",
+      "type": "irregular-verb",
+      "base": "grind",
+      "past": "ground",
+      "participle": "ground",
+      "meaning": "nghiền; xay",
+      "note": ""
+    },
+    {
+      "id": "irregular-062",
+      "type": "irregular-verb",
+      "base": "grow",
+      "past": "grew",
+      "participle": "grown",
+      "meaning": "lớn lên; trồng",
+      "note": ""
+    },
+    {
+      "id": "irregular-063",
+      "type": "irregular-verb",
+      "base": "hang",
+      "past": "hung",
+      "participle": "hung",
+      "meaning": "treo; mắc",
+      "note": "Khi nói về hành hình, thường dùng hanged–hanged."
+    },
+    {
+      "id": "irregular-064",
+      "type": "irregular-verb",
+      "base": "have",
+      "past": "had",
+      "participle": "had",
+      "meaning": "có; dùng (trợ động từ)",
+      "note": ""
+    },
+    {
+      "id": "irregular-065",
+      "type": "irregular-verb",
+      "base": "hear",
+      "past": "heard",
+      "participle": "heard",
+      "meaning": "nghe",
+      "note": ""
+    },
+    {
+      "id": "irregular-066",
+      "type": "irregular-verb",
+      "base": "hide",
+      "past": "hid",
+      "participle": "hidden",
+      "meaning": "giấu; trốn",
+      "note": ""
+    },
+    {
+      "id": "irregular-067",
+      "type": "irregular-verb",
+      "base": "hit",
+      "past": "hit",
+      "participle": "hit",
+      "meaning": "đánh; va vào",
+      "note": ""
+    },
+    {
+      "id": "irregular-068",
+      "type": "irregular-verb",
+      "base": "hold",
+      "past": "held",
+      "participle": "held",
+      "meaning": "cầm; giữ",
+      "note": ""
+    },
+    {
+      "id": "irregular-069",
+      "type": "irregular-verb",
+      "base": "hurt",
+      "past": "hurt",
+      "participle": "hurt",
+      "meaning": "làm đau; bị đau",
+      "note": ""
+    },
+    {
+      "id": "irregular-070",
+      "type": "irregular-verb",
+      "base": "keep",
+      "past": "kept",
+      "participle": "kept",
+      "meaning": "giữ; tiếp tục",
+      "note": ""
+    },
+    {
+      "id": "irregular-071",
+      "type": "irregular-verb",
+      "base": "kneel",
+      "past": "knelt/kneeled",
+      "participle": "knelt/kneeled",
+      "meaning": "quỳ",
+      "note": ""
+    },
+    {
+      "id": "irregular-072",
+      "type": "irregular-verb",
+      "base": "know",
+      "past": "knew",
+      "participle": "known",
+      "meaning": "biết",
+      "note": ""
+    },
+    {
+      "id": "irregular-073",
+      "type": "irregular-verb",
+      "base": "lay",
+      "past": "laid",
+      "participle": "laid",
+      "meaning": "đặt xuống; đẻ trứng",
+      "note": ""
+    },
+    {
+      "id": "irregular-074",
+      "type": "irregular-verb",
+      "base": "lead",
+      "past": "led",
+      "participle": "led",
+      "meaning": "dẫn dắt; lãnh đạo",
+      "note": ""
+    },
+    {
+      "id": "irregular-075",
+      "type": "irregular-verb",
+      "base": "lean",
+      "past": "leaned/leant",
+      "participle": "leaned/leant",
+      "meaning": "nghiêng; dựa",
+      "note": ""
+    },
+    {
+      "id": "irregular-076",
+      "type": "irregular-verb",
+      "base": "leap",
+      "past": "leaped/leapt",
+      "participle": "leaped/leapt",
+      "meaning": "nhảy vọt",
+      "note": ""
+    },
+    {
+      "id": "irregular-077",
+      "type": "irregular-verb",
+      "base": "learn",
+      "past": "learned/learnt",
+      "participle": "learned/learnt",
+      "meaning": "học",
+      "note": ""
+    },
+    {
+      "id": "irregular-078",
+      "type": "irregular-verb",
+      "base": "leave",
+      "past": "left",
+      "participle": "left",
+      "meaning": "rời đi; để lại",
+      "note": ""
+    },
+    {
+      "id": "irregular-079",
+      "type": "irregular-verb",
+      "base": "lend",
+      "past": "lent",
+      "participle": "lent",
+      "meaning": "cho mượn; cho vay",
+      "note": ""
+    },
+    {
+      "id": "irregular-080",
+      "type": "irregular-verb",
+      "base": "let",
+      "past": "let",
+      "participle": "let",
+      "meaning": "để; cho phép",
+      "note": ""
+    },
+    {
+      "id": "irregular-081",
+      "type": "irregular-verb",
+      "base": "lie",
+      "past": "lay",
+      "participle": "lain",
+      "meaning": "nằm",
+      "note": "Nghĩa là nằm/ngả lưng. “Nói dối” là lie–lied–lied."
+    },
+    {
+      "id": "irregular-082",
+      "type": "irregular-verb",
+      "base": "light",
+      "past": "lit/lighted",
+      "participle": "lit/lighted",
+      "meaning": "thắp sáng; chiếu sáng",
+      "note": ""
+    },
+    {
+      "id": "irregular-083",
+      "type": "irregular-verb",
+      "base": "lose",
+      "past": "lost",
+      "participle": "lost",
+      "meaning": "mất; thua",
+      "note": ""
+    },
+    {
+      "id": "irregular-084",
+      "type": "irregular-verb",
+      "base": "make",
+      "past": "made",
+      "participle": "made",
+      "meaning": "làm; chế tạo",
+      "note": ""
+    },
+    {
+      "id": "irregular-085",
+      "type": "irregular-verb",
+      "base": "mean",
+      "past": "meant",
+      "participle": "meant",
+      "meaning": "có nghĩa; định làm",
+      "note": ""
+    },
+    {
+      "id": "irregular-086",
+      "type": "irregular-verb",
+      "base": "meet",
+      "past": "met",
+      "participle": "met",
+      "meaning": "gặp",
+      "note": ""
+    },
+    {
+      "id": "irregular-087",
+      "type": "irregular-verb",
+      "base": "mislead",
+      "past": "misled",
+      "participle": "misled",
+      "meaning": "dẫn dắt sai; đánh lừa",
+      "note": ""
+    },
+    {
+      "id": "irregular-088",
+      "type": "irregular-verb",
+      "base": "mistake",
+      "past": "mistook",
+      "participle": "mistaken",
+      "meaning": "nhầm lẫn",
+      "note": ""
+    },
+    {
+      "id": "irregular-089",
+      "type": "irregular-verb",
+      "base": "misunderstand",
+      "past": "misunderstood",
+      "participle": "misunderstood",
+      "meaning": "hiểu nhầm",
+      "note": ""
+    },
+    {
+      "id": "irregular-090",
+      "type": "irregular-verb",
+      "base": "overcome",
+      "past": "overcame",
+      "participle": "overcome",
+      "meaning": "vượt qua",
+      "note": ""
+    },
+    {
+      "id": "irregular-091",
+      "type": "irregular-verb",
+      "base": "overdo",
+      "past": "overdid",
+      "participle": "overdone",
+      "meaning": "làm quá mức",
+      "note": ""
+    },
+    {
+      "id": "irregular-092",
+      "type": "irregular-verb",
+      "base": "overtake",
+      "past": "overtook",
+      "participle": "overtaken",
+      "meaning": "vượt qua; đuổi kịp",
+      "note": ""
+    },
+    {
+      "id": "irregular-093",
+      "type": "irregular-verb",
+      "base": "overthrow",
+      "past": "overthrew",
+      "participle": "overthrown",
+      "meaning": "lật đổ",
+      "note": ""
+    },
+    {
+      "id": "irregular-094",
+      "type": "irregular-verb",
+      "base": "pay",
+      "past": "paid",
+      "participle": "paid",
+      "meaning": "trả tiền; thanh toán",
+      "note": ""
+    },
+    {
+      "id": "irregular-095",
+      "type": "irregular-verb",
+      "base": "plead",
+      "past": "pleaded/pled",
+      "participle": "pleaded/pled",
+      "meaning": "biện hộ; khẩn cầu",
+      "note": ""
+    },
+    {
+      "id": "irregular-096",
+      "type": "irregular-verb",
+      "base": "prove",
+      "past": "proved",
+      "participle": "proven/proved",
+      "meaning": "chứng minh",
+      "note": ""
+    },
+    {
+      "id": "irregular-097",
+      "type": "irregular-verb",
+      "base": "put",
+      "past": "put",
+      "participle": "put",
+      "meaning": "đặt; để",
+      "note": ""
+    },
+    {
+      "id": "irregular-098",
+      "type": "irregular-verb",
+      "base": "quit",
+      "past": "quit/quitted",
+      "participle": "quit/quitted",
+      "meaning": "bỏ; chấm dứt",
+      "note": ""
+    },
+    {
+      "id": "irregular-099",
+      "type": "irregular-verb",
+      "base": "read",
+      "past": "read",
+      "participle": "read",
+      "meaning": "đọc",
+      "note": "V1 phát âm /riːd/; V2 và V3 phát âm /red/."
+    },
+    {
+      "id": "irregular-100",
+      "type": "irregular-verb",
+      "base": "ride",
+      "past": "rode",
+      "participle": "ridden",
+      "meaning": "cưỡi; đi xe",
+      "note": ""
+    },
+    {
+      "id": "irregular-101",
+      "type": "irregular-verb",
+      "base": "ring",
+      "past": "rang",
+      "participle": "rung",
+      "meaning": "reo; rung chuông",
+      "note": ""
+    },
+    {
+      "id": "irregular-102",
+      "type": "irregular-verb",
+      "base": "rise",
+      "past": "rose",
+      "participle": "risen",
+      "meaning": "tăng; mọc; đứng dậy",
+      "note": ""
+    },
+    {
+      "id": "irregular-103",
+      "type": "irregular-verb",
+      "base": "run",
+      "past": "ran",
+      "participle": "run",
+      "meaning": "chạy; vận hành",
+      "note": ""
+    },
+    {
+      "id": "irregular-104",
+      "type": "irregular-verb",
+      "base": "say",
+      "past": "said",
+      "participle": "said",
+      "meaning": "nói",
+      "note": ""
+    },
+    {
+      "id": "irregular-105",
+      "type": "irregular-verb",
+      "base": "see",
+      "past": "saw",
+      "participle": "seen",
+      "meaning": "nhìn thấy",
+      "note": ""
+    },
+    {
+      "id": "irregular-106",
+      "type": "irregular-verb",
+      "base": "seek",
+      "past": "sought",
+      "participle": "sought",
+      "meaning": "tìm kiếm; tìm cách",
+      "note": ""
+    },
+    {
+      "id": "irregular-107",
+      "type": "irregular-verb",
+      "base": "sell",
+      "past": "sold",
+      "participle": "sold",
+      "meaning": "bán",
+      "note": ""
+    },
+    {
+      "id": "irregular-108",
+      "type": "irregular-verb",
+      "base": "send",
+      "past": "sent",
+      "participle": "sent",
+      "meaning": "gửi",
+      "note": ""
+    },
+    {
+      "id": "irregular-109",
+      "type": "irregular-verb",
+      "base": "set",
+      "past": "set",
+      "participle": "set",
+      "meaning": "đặt; thiết lập",
+      "note": ""
+    },
+    {
+      "id": "irregular-110",
+      "type": "irregular-verb",
+      "base": "sew",
+      "past": "sewed",
+      "participle": "sewn/sewed",
+      "meaning": "may vá",
+      "note": ""
+    },
+    {
+      "id": "irregular-111",
+      "type": "irregular-verb",
+      "base": "shake",
+      "past": "shook",
+      "participle": "shaken",
+      "meaning": "lắc; bắt tay",
+      "note": ""
+    },
+    {
+      "id": "irregular-112",
+      "type": "irregular-verb",
+      "base": "shed",
+      "past": "shed",
+      "participle": "shed",
+      "meaning": "rụng; làm rơi; trút bỏ",
+      "note": ""
+    },
+    {
+      "id": "irregular-113",
+      "type": "irregular-verb",
+      "base": "shine",
+      "past": "shone/shined",
+      "participle": "shone/shined",
+      "meaning": "tỏa sáng; đánh bóng",
+      "note": "Shined thường dùng khi nói về việc đánh bóng một vật."
+    },
+    {
+      "id": "irregular-114",
+      "type": "irregular-verb",
+      "base": "shoot",
+      "past": "shot",
+      "participle": "shot",
+      "meaning": "bắn; quay phim",
+      "note": ""
+    },
+    {
+      "id": "irregular-115",
+      "type": "irregular-verb",
+      "base": "show",
+      "past": "showed",
+      "participle": "shown/showed",
+      "meaning": "cho thấy; trình diễn",
+      "note": ""
+    },
+    {
+      "id": "irregular-116",
+      "type": "irregular-verb",
+      "base": "shrink",
+      "past": "shrank/shrunk",
+      "participle": "shrunk/shrunken",
+      "meaning": "co lại; thu nhỏ",
+      "note": ""
+    },
+    {
+      "id": "irregular-117",
+      "type": "irregular-verb",
+      "base": "shut",
+      "past": "shut",
+      "participle": "shut",
+      "meaning": "đóng",
+      "note": ""
+    },
+    {
+      "id": "irregular-118",
+      "type": "irregular-verb",
+      "base": "sing",
+      "past": "sang",
+      "participle": "sung",
+      "meaning": "hát",
+      "note": ""
+    },
+    {
+      "id": "irregular-119",
+      "type": "irregular-verb",
+      "base": "sink",
+      "past": "sank/sunk",
+      "participle": "sunk/sunken",
+      "meaning": "chìm; lún",
+      "note": ""
+    },
+    {
+      "id": "irregular-120",
+      "type": "irregular-verb",
+      "base": "sit",
+      "past": "sat",
+      "participle": "sat",
+      "meaning": "ngồi",
+      "note": ""
+    },
+    {
+      "id": "irregular-121",
+      "type": "irregular-verb",
+      "base": "sleep",
+      "past": "slept",
+      "participle": "slept",
+      "meaning": "ngủ",
+      "note": ""
+    },
+    {
+      "id": "irregular-122",
+      "type": "irregular-verb",
+      "base": "slide",
+      "past": "slid",
+      "participle": "slid",
+      "meaning": "trượt; lướt",
+      "note": ""
+    },
+    {
+      "id": "irregular-123",
+      "type": "irregular-verb",
+      "base": "sling",
+      "past": "slung",
+      "participle": "slung",
+      "meaning": "ném; quăng",
+      "note": ""
+    },
+    {
+      "id": "irregular-124",
+      "type": "irregular-verb",
+      "base": "slit",
+      "past": "slit",
+      "participle": "slit",
+      "meaning": "rạch; xẻ",
+      "note": ""
+    },
+    {
+      "id": "irregular-125",
+      "type": "irregular-verb",
+      "base": "smell",
+      "past": "smelled/smelt",
+      "participle": "smelled/smelt",
+      "meaning": "ngửi; có mùi",
+      "note": ""
+    },
+    {
+      "id": "irregular-126",
+      "type": "irregular-verb",
+      "base": "speak",
+      "past": "spoke",
+      "participle": "spoken",
+      "meaning": "nói; phát biểu",
+      "note": ""
+    },
+    {
+      "id": "irregular-127",
+      "type": "irregular-verb",
+      "base": "spend",
+      "past": "spent",
+      "participle": "spent",
+      "meaning": "tiêu; dành thời gian",
+      "note": ""
+    },
+    {
+      "id": "irregular-128",
+      "type": "irregular-verb",
+      "base": "spill",
+      "past": "spilled/spilt",
+      "participle": "spilled/spilt",
+      "meaning": "làm đổ; tràn",
+      "note": ""
+    },
+    {
+      "id": "irregular-129",
+      "type": "irregular-verb",
+      "base": "spin",
+      "past": "spun",
+      "participle": "spun",
+      "meaning": "quay; kéo sợi",
+      "note": ""
+    },
+    {
+      "id": "irregular-130",
+      "type": "irregular-verb",
+      "base": "spit",
+      "past": "spat/spit",
+      "participle": "spat/spit",
+      "meaning": "nhổ; khạc",
+      "note": ""
+    },
+    {
+      "id": "irregular-131",
+      "type": "irregular-verb",
+      "base": "split",
+      "past": "split",
+      "participle": "split",
+      "meaning": "chia; tách",
+      "note": ""
+    },
+    {
+      "id": "irregular-132",
+      "type": "irregular-verb",
+      "base": "spread",
+      "past": "spread",
+      "participle": "spread",
+      "meaning": "lan rộng; trải ra",
+      "note": ""
+    },
+    {
+      "id": "irregular-133",
+      "type": "irregular-verb",
+      "base": "spring",
+      "past": "sprang/sprung",
+      "participle": "sprung",
+      "meaning": "bật lên; phát sinh",
+      "note": ""
+    },
+    {
+      "id": "irregular-134",
+      "type": "irregular-verb",
+      "base": "stand",
+      "past": "stood",
+      "participle": "stood",
+      "meaning": "đứng; chịu đựng",
+      "note": ""
+    },
+    {
+      "id": "irregular-135",
+      "type": "irregular-verb",
+      "base": "steal",
+      "past": "stole",
+      "participle": "stolen",
+      "meaning": "ăn cắp",
+      "note": ""
+    },
+    {
+      "id": "irregular-136",
+      "type": "irregular-verb",
+      "base": "stick",
+      "past": "stuck",
+      "participle": "stuck",
+      "meaning": "dính; đâm vào",
+      "note": ""
+    },
+    {
+      "id": "irregular-137",
+      "type": "irregular-verb",
+      "base": "sting",
+      "past": "stung",
+      "participle": "stung",
+      "meaning": "chích; đốt",
+      "note": ""
+    },
+    {
+      "id": "irregular-138",
+      "type": "irregular-verb",
+      "base": "stink",
+      "past": "stank/stunk",
+      "participle": "stunk",
+      "meaning": "bốc mùi",
+      "note": ""
+    },
+    {
+      "id": "irregular-139",
+      "type": "irregular-verb",
+      "base": "strike",
+      "past": "struck",
+      "participle": "struck/stricken",
+      "meaning": "đánh; đình công",
+      "note": "Stricken thường dùng trong một số cụm như stricken with grief."
+    },
+    {
+      "id": "irregular-140",
+      "type": "irregular-verb",
+      "base": "string",
+      "past": "strung",
+      "participle": "strung",
+      "meaning": "xâu chuỗi; căng dây",
+      "note": ""
+    },
+    {
+      "id": "irregular-141",
+      "type": "irregular-verb",
+      "base": "swear",
+      "past": "swore",
+      "participle": "sworn",
+      "meaning": "thề; chửi thề",
+      "note": ""
+    },
+    {
+      "id": "irregular-142",
+      "type": "irregular-verb",
+      "base": "sweep",
+      "past": "swept",
+      "participle": "swept",
+      "meaning": "quét",
+      "note": ""
+    },
+    {
+      "id": "irregular-143",
+      "type": "irregular-verb",
+      "base": "swell",
+      "past": "swelled",
+      "participle": "swollen/swelled",
+      "meaning": "sưng; phồng lên",
+      "note": ""
+    },
+    {
+      "id": "irregular-144",
+      "type": "irregular-verb",
+      "base": "swim",
+      "past": "swam",
+      "participle": "swum",
+      "meaning": "bơi",
+      "note": ""
+    },
+    {
+      "id": "irregular-145",
+      "type": "irregular-verb",
+      "base": "swing",
+      "past": "swung",
+      "participle": "swung",
+      "meaning": "đung đưa; xoay",
+      "note": ""
+    },
+    {
+      "id": "irregular-146",
+      "type": "irregular-verb",
+      "base": "take",
+      "past": "took",
+      "participle": "taken",
+      "meaning": "lấy; mang; đưa",
+      "note": ""
+    },
+    {
+      "id": "irregular-147",
+      "type": "irregular-verb",
+      "base": "teach",
+      "past": "taught",
+      "participle": "taught",
+      "meaning": "dạy",
+      "note": ""
+    },
+    {
+      "id": "irregular-148",
+      "type": "irregular-verb",
+      "base": "tear",
+      "past": "tore",
+      "participle": "torn",
+      "meaning": "xé; rách",
+      "note": ""
+    },
+    {
+      "id": "irregular-149",
+      "type": "irregular-verb",
+      "base": "tell",
+      "past": "told",
+      "participle": "told",
+      "meaning": "kể; bảo",
+      "note": ""
+    },
+    {
+      "id": "irregular-150",
+      "type": "irregular-verb",
+      "base": "think",
+      "past": "thought",
+      "participle": "thought",
+      "meaning": "nghĩ; cho rằng",
+      "note": ""
+    },
+    {
+      "id": "irregular-151",
+      "type": "irregular-verb",
+      "base": "throw",
+      "past": "threw",
+      "participle": "thrown",
+      "meaning": "ném",
+      "note": ""
+    },
+    {
+      "id": "irregular-152",
+      "type": "irregular-verb",
+      "base": "thrust",
+      "past": "thrust",
+      "participle": "thrust",
+      "meaning": "đẩy mạnh; thúc",
+      "note": ""
+    },
+    {
+      "id": "irregular-153",
+      "type": "irregular-verb",
+      "base": "tread",
+      "past": "trod",
+      "participle": "trodden/trod",
+      "meaning": "giẫm; bước đi",
+      "note": ""
+    },
+    {
+      "id": "irregular-154",
+      "type": "irregular-verb",
+      "base": "undergo",
+      "past": "underwent",
+      "participle": "undergone",
+      "meaning": "trải qua; chịu đựng",
+      "note": ""
+    },
+    {
+      "id": "irregular-155",
+      "type": "irregular-verb",
+      "base": "understand",
+      "past": "understood",
+      "participle": "understood",
+      "meaning": "hiểu",
+      "note": ""
+    },
+    {
+      "id": "irregular-156",
+      "type": "irregular-verb",
+      "base": "undertake",
+      "past": "undertook",
+      "participle": "undertaken",
+      "meaning": "đảm nhận; cam kết làm",
+      "note": ""
+    },
+    {
+      "id": "irregular-157",
+      "type": "irregular-verb",
+      "base": "undo",
+      "past": "undid",
+      "participle": "undone",
+      "meaning": "tháo; hoàn tác",
+      "note": ""
+    },
+    {
+      "id": "irregular-158",
+      "type": "irregular-verb",
+      "base": "uphold",
+      "past": "upheld",
+      "participle": "upheld",
+      "meaning": "ủng hộ; duy trì",
+      "note": ""
+    },
+    {
+      "id": "irregular-159",
+      "type": "irregular-verb",
+      "base": "upset",
+      "past": "upset",
+      "participle": "upset",
+      "meaning": "làm đảo lộn; làm buồn",
+      "note": ""
+    },
+    {
+      "id": "irregular-160",
+      "type": "irregular-verb",
+      "base": "wake",
+      "past": "woke/waked",
+      "participle": "woken/waked",
+      "meaning": "thức dậy; đánh thức",
+      "note": ""
+    },
+    {
+      "id": "irregular-161",
+      "type": "irregular-verb",
+      "base": "wear",
+      "past": "wore",
+      "participle": "worn",
+      "meaning": "mặc; đeo; mòn",
+      "note": ""
+    },
+    {
+      "id": "irregular-162",
+      "type": "irregular-verb",
+      "base": "weave",
+      "past": "wove/weaved",
+      "participle": "woven/weaved",
+      "meaning": "dệt; đan xen",
+      "note": ""
+    },
+    {
+      "id": "irregular-163",
+      "type": "irregular-verb",
+      "base": "weep",
+      "past": "wept",
+      "participle": "wept",
+      "meaning": "khóc",
+      "note": ""
+    },
+    {
+      "id": "irregular-164",
+      "type": "irregular-verb",
+      "base": "wet",
+      "past": "wet/wetted",
+      "participle": "wet/wetted",
+      "meaning": "làm ướt",
+      "note": ""
+    },
+    {
+      "id": "irregular-165",
+      "type": "irregular-verb",
+      "base": "win",
+      "past": "won",
+      "participle": "won",
+      "meaning": "thắng; giành chiến thắng",
+      "note": ""
+    },
+    {
+      "id": "irregular-166",
+      "type": "irregular-verb",
+      "base": "wind",
+      "past": "wound",
+      "participle": "wound",
+      "meaning": "cuốn; lên dây",
+      "note": "Wind là /waɪnd/; dạng quá khứ wound phát âm /waʊnd/."
+    },
+    {
+      "id": "irregular-167",
+      "type": "irregular-verb",
+      "base": "withdraw",
+      "past": "withdrew",
+      "participle": "withdrawn",
+      "meaning": "rút lui; rút tiền",
+      "note": ""
+    },
+    {
+      "id": "irregular-168",
+      "type": "irregular-verb",
+      "base": "withstand",
+      "past": "withstood",
+      "participle": "withstood",
+      "meaning": "chống chịu",
+      "note": ""
+    },
+    {
+      "id": "irregular-169",
+      "type": "irregular-verb",
+      "base": "wring",
+      "past": "wrung",
+      "participle": "wrung",
+      "meaning": "vắt; xoắn",
+      "note": ""
+    },
+    {
+      "id": "irregular-170",
+      "type": "irregular-verb",
+      "base": "write",
+      "past": "wrote",
+      "participle": "written",
+      "meaning": "viết",
+      "note": ""
+    },
+    {
+      "id": "irregular-171",
+      "type": "irregular-verb",
+      "base": "backslide",
+      "past": "backslid",
+      "participle": "backslidden/backslid",
+      "meaning": "thụt lùi; tái sa sút",
+      "note": ""
+    },
+    {
+      "id": "irregular-172",
+      "type": "irregular-verb",
+      "base": "bereave",
+      "past": "bereaved/bereft",
+      "participle": "bereaved/bereft",
+      "meaning": "mất người thân",
+      "note": ""
+    },
+    {
+      "id": "irregular-173",
+      "type": "irregular-verb",
+      "base": "beset",
+      "past": "beset",
+      "participle": "beset",
+      "meaning": "bủa vây; gây khó khăn",
+      "note": ""
+    },
+    {
+      "id": "irregular-174",
+      "type": "irregular-verb",
+      "base": "browbeat",
+      "past": "browbeat",
+      "participle": "browbeaten",
+      "meaning": "hăm dọa; bắt nạt bằng lời",
+      "note": ""
+    },
+    {
+      "id": "irregular-175",
+      "type": "irregular-verb",
+      "base": "clothe",
+      "past": "clothed/clad",
+      "participle": "clothed/clad",
+      "meaning": "mặc quần áo cho",
+      "note": ""
+    },
+    {
+      "id": "irregular-176",
+      "type": "irregular-verb",
+      "base": "crow",
+      "past": "crew/crowed",
+      "participle": "crowed",
+      "meaning": "gáy; đắc chí",
+      "note": ""
+    },
+    {
+      "id": "irregular-177",
+      "type": "irregular-verb",
+      "base": "dive",
+      "past": "dived/dove",
+      "participle": "dived",
+      "meaning": "lặn; lao xuống",
+      "note": "Dove là dạng quá khứ phổ biến trong tiếng Anh Mỹ."
+    },
+    {
+      "id": "irregular-178",
+      "type": "irregular-verb",
+      "base": "disprove",
+      "past": "disproved",
+      "participle": "disproved/disproven",
+      "meaning": "bác bỏ; chứng minh là sai",
+      "note": ""
+    },
+    {
+      "id": "irregular-179",
+      "type": "irregular-verb",
+      "base": "hew",
+      "past": "hewed",
+      "participle": "hewn/hewed",
+      "meaning": "đẽo; chặt gọt",
+      "note": ""
+    },
+    {
+      "id": "irregular-180",
+      "type": "irregular-verb",
+      "base": "input",
+      "past": "input/inputted",
+      "participle": "input/inputted",
+      "meaning": "nhập dữ liệu",
+      "note": ""
+    },
+    {
+      "id": "irregular-181",
+      "type": "irregular-verb",
+      "base": "misread",
+      "past": "misread",
+      "participle": "misread",
+      "meaning": "đọc nhầm",
+      "note": "V2 và V3 phát âm /ˌmɪsˈred/."
+    },
+    {
+      "id": "irregular-182",
+      "type": "irregular-verb",
+      "base": "offset",
+      "past": "offset",
+      "participle": "offset",
+      "meaning": "bù đắp; cân bằng",
+      "note": ""
+    },
+    {
+      "id": "irregular-183",
+      "type": "irregular-verb",
+      "base": "outdo",
+      "past": "outdid",
+      "participle": "outdone",
+      "meaning": "làm tốt hơn; vượt trội",
+      "note": ""
+    },
+    {
+      "id": "irregular-184",
+      "type": "irregular-verb",
+      "base": "outrun",
+      "past": "outran",
+      "participle": "outrun",
+      "meaning": "chạy nhanh hơn; bỏ xa",
+      "note": ""
+    },
+    {
+      "id": "irregular-185",
+      "type": "irregular-verb",
+      "base": "overrun",
+      "past": "overran",
+      "participle": "overrun",
+      "meaning": "tràn ngập; vượt quá",
+      "note": ""
+    },
+    {
+      "id": "irregular-186",
+      "type": "irregular-verb",
+      "base": "proofread",
+      "past": "proofread",
+      "participle": "proofread",
+      "meaning": "đọc soát lỗi",
+      "note": ""
+    },
+    {
+      "id": "irregular-187",
+      "type": "irregular-verb",
+      "base": "reset",
+      "past": "reset",
+      "participle": "reset",
+      "meaning": "đặt lại; khởi động lại",
+      "note": ""
+    },
+    {
+      "id": "irregular-188",
+      "type": "irregular-verb",
+      "base": "rewind",
+      "past": "rewound",
+      "participle": "rewound",
+      "meaning": "quay ngược; tua lại",
+      "note": ""
+    },
+    {
+      "id": "irregular-189",
+      "type": "irregular-verb",
+      "base": "typeset",
+      "past": "typeset",
+      "participle": "typeset",
+      "meaning": "dàn chữ; sắp chữ",
+      "note": ""
+    },
+    {
+      "id": "irregular-190",
+      "type": "irregular-verb",
+      "base": "unbind",
+      "past": "unbound",
+      "participle": "unbound",
+      "meaning": "tháo dây; giải phóng",
+      "note": ""
+    },
+    {
+      "id": "irregular-191",
+      "type": "irregular-verb",
+      "base": "unfreeze",
+      "past": "unfroze",
+      "participle": "unfrozen",
+      "meaning": "làm tan băng; mở đóng băng",
+      "note": ""
+    },
+    {
+      "id": "irregular-192",
+      "type": "irregular-verb",
+      "base": "unwind",
+      "past": "unwound",
+      "participle": "unwound",
+      "meaning": "tháo cuộn; thư giãn",
+      "note": ""
+    }
+  ]
+}
