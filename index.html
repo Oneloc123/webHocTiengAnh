@@ -888,6 +888,7 @@ const SOURCE_CATALOG=[
   {file:'Advanced_Vocab_-_Designed_for_targets_65_and_above_2026-09-26.csv',path:'data/vocabulary-levels/Advanced_Vocab_-_Designed_for_targets_65_and_above_2026-09-26.csv',label:'Từ vựng nâng cao',icon:'🚀',description:'Dành cho mục tiêu từ 65 điểm trở lên',group:'levels'},
   {file:'Office_and_Employment_Vocabulary.csv',path:'data/topics/Office_and_Employment_Vocabulary.csv',label:'Văn phòng & việc làm',icon:'💼',description:'Tuyển dụng, công sở, nhân sự, lương thưởng và giao tiếp công việc',group:'work'},
   {file:'Business_and_Economics_Vocabulary.csv',path:'data/topics/Business_and_Economics_Vocabulary.csv',label:'Kinh doanh',icon:'📈',description:'Quản trị, thị trường, marketing, tài chính, thương mại và khởi nghiệp',group:'business'},
+  {file:'Household_Objects_Vocabulary.csv',path:'data/topics/Household_Objects_Vocabulary.csv',label:'Đồ vật trong nhà',icon:'🏠',description:'Đồ nội thất, đồ bếp, thiết bị gia dụng, phòng tắm, vệ sinh và vật dụng hằng ngày',group:'household'},
   {file:'Phrasal_Verbs.csv',path:'data/phrases/Phrasal_Verbs.csv',label:'Cụm động từ',icon:'🔗',description:'Phrasal verbs thường gặp',group:'phrases'},
   {file:'Noun_Phrases.csv',path:'data/phrases/Noun_Phrases.csv',label:'Cụm danh từ',icon:'🧩',description:'Cụm danh từ và cách dùng',group:'phrases'}
 ];
@@ -954,6 +955,8 @@ function openTopicPicker(){
       <div class="topic-grid">${sourceCards.filter(x=>x.group==='work'&&x.total>0).map(card).join('')||'<div class="topic-empty">Đang nạp bộ từ văn phòng & việc làm…</div>'}</div>
       <div class="topic-group-title">Chủ đề kinh doanh</div>
       <div class="topic-grid">${sourceCards.filter(x=>x.group==='business'&&x.total>0).map(card).join('')||'<div class="topic-empty">Đang nạp bộ từ kinh doanh…</div>'}</div>
+      <div class="topic-group-title">Đồ vật trong nhà</div>
+      <div class="topic-grid">${sourceCards.filter(x=>x.group==='household'&&x.total>0).map(card).join('')||'<div class="topic-empty">Đang nạp bộ từ đồ vật trong nhà…</div>'}</div>
       <div class="topic-group-title">Bộ học chuyên biệt</div>
       <div class="topic-grid">
         <button class="topic-card irregular-set-card" type="button" data-open-irregular-verbs>
