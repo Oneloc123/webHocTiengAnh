@@ -466,55 +466,12 @@ input,select,textarea{font-family:inherit;font-size:16px;}
 }
 .slide.reverse-mode .big-word{font-size:clamp(23px,7vw,36px);line-height:1.22;}
 
-/* ============ IRREGULAR VERBS — bảng V1/V2/V3 và thẻ ôn tập ============ */
-.iv-root{padding-bottom:8px;}
-.iv-subtitle{font-size:12.5px;line-height:1.55;color:var(--muted);margin:6px 0 14px;}
-.iv-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:12px 0 16px;}
-.iv-stat{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 4px;border:1px solid var(--border);border-radius:12px;background:var(--card);min-width:0;}
-.iv-stat strong{font-size:17px;line-height:1.15;color:var(--primary);}
-.iv-stat span{font-size:10px;color:var(--muted);text-align:center;line-height:1.25;}
-.iv-search-label{display:block;font-size:11px;color:var(--muted);margin:10px 0 6px;}
-.iv-search{width:100%;box-sizing:border-box;background:var(--card);color:var(--text);border:1px solid var(--border);border-radius:12px;padding:12px;font-size:14px;outline:none;}
-.iv-search:focus{border-color:var(--primary);}
-.iv-tabs{display:flex;gap:7px;margin:12px 0 7px;}
-.iv-tab{flex:1;padding:10px 8px;border:1px solid var(--border);border-radius:11px;background:var(--card);color:var(--text);font-size:12px;font-weight:800;}
-.iv-tab.active{background:var(--primary);border-color:var(--primary);color:#fff;}
-.iv-result-count{font-size:11px;font-weight:700;color:var(--muted);margin:8px 0;}
-.iv-table-wrap{max-height:44vh;overflow:auto;border:1px solid var(--border);border-radius:12px;background:var(--card);}
-.iv-table{width:100%;min-width:570px;border-collapse:separate;border-spacing:0;font-size:12px;text-align:left;}
-.iv-table th{position:sticky;top:0;z-index:1;background:var(--surface);color:var(--muted);font-size:10px;line-height:1.3;text-transform:uppercase;letter-spacing:.3px;}
-.iv-table th,.iv-table td{padding:9px 8px;border-bottom:1px solid var(--border);vertical-align:top;}
-.iv-table tbody tr:last-child td{border-bottom:0;}
-.iv-table td:nth-child(1),.iv-table td:nth-child(2),.iv-table td:nth-child(3){white-space:nowrap;}
-.iv-word-link,.iv-form-link{padding:0;border:0;background:transparent;color:var(--text);font:inherit;font-weight:800;text-align:left;cursor:pointer;}
-.iv-word-link{color:var(--primary);}
-.iv-form-link{font-weight:650;}
-.iv-meaning{line-height:1.4;}
-.iv-note{font-size:10.5px;color:var(--muted);line-height:1.45;margin-top:4px;}
-.iv-table-foot{font-size:10.5px;line-height:1.4;color:var(--muted);padding:9px 2px 0;}
-.iv-empty,.iv-error,.iv-loading{padding:20px 12px;text-align:center;line-height:1.55;color:var(--muted);font-size:13px;}
-.iv-card-counter{text-align:center;font-size:11px;font-weight:800;color:var(--muted);margin:14px 0 8px;}
-.iv-flashcard{border:1px solid var(--border);border-radius:20px;background:var(--card);padding:24px 16px 16px;text-align:center;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;}
-.iv-card-kicker{font-size:10px;font-weight:800;letter-spacing:1px;color:var(--muted);}
-.iv-card-base{font-size:clamp(32px,8vw,46px);font-weight:900;letter-spacing:-1px;margin:8px 0;color:var(--text);overflow-wrap:anywhere;}
-.iv-card-prompt{font-size:12px;color:var(--muted);line-height:1.45;}
-.iv-answer-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;margin:18px 0 10px;}
-.iv-answer{border:1px solid var(--border);border-radius:12px;padding:11px 6px;min-width:0;}
-.iv-answer span{display:block;font-size:9px;line-height:1.3;color:var(--muted);margin-bottom:6px;}
-.iv-answer strong{display:block;font-size:clamp(14px,3.8vw,19px);overflow-wrap:anywhere;color:var(--primary);}
-.iv-card-meaning{font-size:14px;font-weight:700;margin:7px 0 0;}
-.iv-card-note{width:100%;box-sizing:border-box;padding:8px 10px;border-radius:10px;background:var(--surface);text-align:left;margin-top:10px;}
-.iv-card-actions,.iv-card-nav{display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-top:16px;width:100%;}
-.iv-card-actions .btn,.iv-card-nav .btn{font-size:11px;padding:10px 12px;min-width:0;}
-.iv-card-nav{justify-content:space-between;margin-top:10px;}
-.iv-card-nav .btn{flex:1;}
-.iv-card-nav .btn:disabled{opacity:.35;}
-@media(max-width:390px){
-  .iv-stats{gap:5px;}
-  .iv-stat{padding:9px 2px;}
-  .iv-table th,.iv-table td{padding:8px 7px;}
-  .iv-flashcard{padding:20px 12px 14px;}
-}
+/* ============ IRREGULAR VERB FORMS ON STANDARD FLASHCARDS ============ */
+.irregular-forms{display:grid;grid-template-columns:1fr 1fr;gap:9px;width:100%;max-width:340px;}
+.irregular-form{display:flex;flex-direction:column;align-items:center;gap:7px;min-width:0;padding:12px 6px;border:1px solid rgba(255,255,255,.22);border-radius:13px;background:rgba(0,0,0,.18);}
+.irregular-form span{font-size:10px;color:rgba(255,255,255,.64);line-height:1.35;text-align:center;}
+.irregular-form strong{font-size:clamp(17px,4.8vw,24px);line-height:1.2;overflow-wrap:anywhere;text-align:center;}
+.irregular-note{max-width:340px;text-align:center;line-height:1.45;}
 </style>
 </head>
 <body>
@@ -751,9 +708,9 @@ function touchSourceProgress(w){
 ================================================================== */
 let learnQueue=[], learnIdx=0, currentSource=null, currentTopic=null;
 function getDailyRandomWords(limit=100){
-  let pool=DB.words.filter(w=>w.sourceFile && w.sourceFile!=='Demo' && w.sourceFile!=='Thêm thủ công');
-  if(!pool.length) pool=DB.words.filter(w=>w.sourceFile!=='Demo');
-  if(!pool.length) pool=DB.words.slice();
+  let pool=DB.words.filter(w=>w.type!=='irregular-verb' && w.sourceFile && w.sourceFile!=='Demo' && w.sourceFile!=='Thêm thủ công');
+  if(!pool.length) pool=DB.words.filter(w=>w.type!=='irregular-verb' && w.sourceFile!=='Demo');
+  if(!pool.length) pool=DB.words.filter(w=>w.type!=='irregular-verb');
   pool=pool.slice().sort((a,b)=>{
     const x=String(a.id||a.word), y=String(b.id||b.word);
     return x<y?-1:x>y?1:0;
@@ -903,6 +860,7 @@ const SOURCE_CATALOG=[
   {file:'Noun_Phrases.csv',path:'data/phrases/Noun_Phrases.csv',label:'Cụm danh từ',icon:'🧩',description:'Cụm danh từ và cách dùng',group:'phrases'}
 ];
 function sourceLabel(name){
+  if(name==='Irregular_Verbs.json') return 'Động từ bất quy tắc';
   const item=SOURCE_CATALOG.find(x=>x.file===name);
   if(item) return item.label;
   return String(name||'').replace(/\.csv$/i,'').replace(/[_-]+/g,' ').trim();
@@ -965,7 +923,7 @@ function openTopicPicker(){
         <button class="topic-card irregular-set-card" type="button" data-open-irregular-verbs>
           <div class="topic-card-top"><span class="topic-emoji">🔄</span><span class="topic-card-title">Động từ bất quy tắc</span></div>
           <div class="topic-card-desc">Tra riêng V1, V2, V3; nghĩa tiếng Việt và lưu ý các dạng biến thể.</div>
-          <div class="topic-card-meta">192 động từ · Bảng tra · Thẻ ôn tập</div>
+          <div class="topic-card-meta">192 động từ · V1 trước, chạm để lật</div>
         </button>
       </div>
       ${customTopics.length?`<div class="topic-group-title">Chủ đề từ CSV đã nhập</div>
@@ -985,21 +943,16 @@ function openTopicPicker(){
 
 
 /* ==================================================================
-   IRREGULAR VERBS — kiểu dữ liệu và giao diện riêng
-   Không đưa bộ này vào DB.words vì V1/V2/V3 không phải cấu trúc từ vựng thông thường.
+   IRREGULAR VERBS — integrate with the normal full-screen flashcards
+   Keep verb forms in their own data type, while reusing the card feed and review controls.
 ================================================================== */
+const IRREGULAR_VERB_SOURCE='Irregular_Verbs.json';
 let IRREGULAR_VERBS_DATA=null;
 let IRREGULAR_VERBS_PROMISE=null;
 
 async function openIrregularVerbSet(){
   const old=document.querySelector('.sheet-overlay');
   if(old) closeSheet(old);
-  const ov=openSheet(`
-    <div class="iv-root">
-      <h3>🔄 Động từ bất quy tắc</h3>
-      <div class="iv-subtitle">Bộ dữ liệu riêng V1 · V2 · V3, có nghĩa tiếng Việt và chú thích cách dùng.</div>
-      <div class="iv-loading" id="ivLoading">Đang tải bộ động từ…</div>
-    </div>`);
   try{
     if(!IRREGULAR_VERBS_DATA){
       if(!IRREGULAR_VERBS_PROMISE){
@@ -1014,124 +967,77 @@ async function openIrregularVerbSet(){
       }
       IRREGULAR_VERBS_DATA=await IRREGULAR_VERBS_PROMISE;
     }
-    if(!ov.isConnected) return;
-    mountIrregularVerbUI(ov.querySelector('.iv-root'),IRREGULAR_VERBS_DATA);
+    const pool=prepareIrregularVerbPool(IRREGULAR_VERBS_DATA);
+    buildLearnQueue(pool,{source:IRREGULAR_VERB_SOURCE,freshStart:true});
+    goto('learn');
+    toast('🔄 Động từ bất quy tắc · '+pool.length.toLocaleString('vi-VN')+' từ');
   }catch(error){
     IRREGULAR_VERBS_PROMISE=null;
-    const root=ov.querySelector('.iv-root');
-    if(root) root.innerHTML=`<h3>🔄 Động từ bất quy tắc</h3><div class="iv-error">Không tải được bộ dữ liệu. Hãy kiểm tra file <code>data/irregular-verbs.json</code> đã được đưa lên GitHub Pages chưa.</div>`;
     console.error('Irregular verbs loading failed:',error);
+    toast('⚠ Không tải được bộ động từ bất quy tắc. Hãy thử tải lại trang.');
   }
 }
 
-function mountIrregularVerbUI(root,data){
-  if(!root) return;
-  const verbs=data.verbs;
-  const state={mode:'table',query:'',index:0,revealed:false};
-  root.innerHTML=`
-    <h3>🔄 Động từ bất quy tắc</h3>
-    <div class="iv-subtitle">Học theo một cấu trúc riêng: dạng gốc, quá khứ đơn, quá khứ phân từ và nghĩa. Tìm kiếm được cả ba dạng động từ.</div>
-    <div class="iv-stats">
-      <div class="iv-stat"><strong>${verbs.length}</strong><span>động từ</span></div>
-      <div class="iv-stat"><strong>V1</strong><span>nguyên mẫu</span></div>
-      <div class="iv-stat"><strong>V2</strong><span>quá khứ đơn</span></div>
-      <div class="iv-stat"><strong>V3</strong><span>quá khứ phân từ</span></div>
-    </div>
-    <label class="iv-search-label" for="ivSearch">Tìm theo V1, V2, V3 hoặc nghĩa tiếng Việt</label>
-    <input id="ivSearch" class="iv-search" type="search" placeholder="Ví dụ: go, went, gone, đi…" autocomplete="off">
-    <div class="iv-tabs" role="tablist" aria-label="Cách học động từ bất quy tắc">
-      <button class="iv-tab active" type="button" data-iv-mode="table">📋 Bảng tra</button>
-      <button class="iv-tab" type="button" data-iv-mode="cards">🧠 Luyện thẻ</button>
-    </div>
-    <div class="iv-result-count" id="ivResultCount"></div>
-    <div id="ivBody"></div>
-  `;
-  const search=root.querySelector('#ivSearch');
-  const body=root.querySelector('#ivBody');
-  const count=root.querySelector('#ivResultCount');
-  const tabs=[...root.querySelectorAll('[data-iv-mode]')];
-
-  function filteredVerbs(){
-    const q=state.query.trim().toLocaleLowerCase('vi');
-    if(!q) return verbs;
-    return verbs.filter(v=>[v.base,v.past,v.participle,v.meaning,v.note].some(x=>String(x||'').toLocaleLowerCase('vi').includes(q)));
-  }
-  function setMode(mode){
-    state.mode=mode;
-    state.revealed=false;
-    tabs.forEach(b=>b.classList.toggle('active',b.dataset.ivMode===mode));
-    renderBody();
-  }
-  function renderBody(){
-    const items=filteredVerbs();
-    count.textContent=`${items.length.toLocaleString('vi-VN')} / ${verbs.length.toLocaleString('vi-VN')} động từ`;
-    if(!items.length){
-      body.innerHTML='<div class="iv-empty">Không tìm thấy động từ phù hợp.</div>';
-      return;
-    }
-    if(state.index>=items.length) state.index=items.length-1;
-    if(state.mode==='table'){
-      body.innerHTML=`
-        <div class="iv-table-wrap">
-          <table class="iv-table">
-            <thead><tr><th>V1 · Nguyên mẫu</th><th>V2 · Quá khứ</th><th>V3 · Phân từ II</th><th>Nghĩa tiếng Việt</th></tr></thead>
-            <tbody>${items.map(v=>`
-              <tr>
-                <td><button type="button" class="iv-word-link" data-iv-study-id="${esc(v.id)}" title="Mở thẻ ôn tập">${esc(v.base)}</button></td>
-                <td><button type="button" class="iv-form-link" data-iv-speak="${esc(v.past)}">${esc(v.past)}</button></td>
-                <td><button type="button" class="iv-form-link" data-iv-speak="${esc(v.participle)}">${esc(v.participle)}</button></td>
-                <td><div class="iv-meaning">${esc(v.meaning)}</div>${v.note?`<div class="iv-note">${esc(v.note)}</div>`:''}</td>
-              </tr>`).join('')}</tbody>
-          </table>
-        </div>
-        <div class="iv-table-foot">Chạm vào V1 để mở thẻ ôn tập; chạm vào dạng V2/V3 để nghe phát âm.</div>
-      `;
-      body.querySelectorAll('[data-iv-speak]').forEach(btn=>btn.addEventListener('click',()=>speak(btn.dataset.ivSpeak)));
-      body.querySelectorAll('[data-iv-study-id]').forEach(btn=>btn.addEventListener('click',()=>{
-        const found=items.findIndex(v=>v.id===btn.dataset.ivStudyId);
-        state.index=Math.max(0,found);
-        setMode('cards');
-      }));
+function prepareIrregularVerbPool(data){
+  const pool=[];
+  data.verbs.forEach(v=>{
+    const id=makeId(v.base,IRREGULAR_VERB_SOURCE);
+    let w=DB.words.find(item=>item.id===id);
+    const verbForms={base:v.base,past:v.past,participle:v.participle};
+    if(!w){
+      w=newWordObj({
+        id,
+        word:v.base,
+        meaning:v.meaning,
+        pronunciation:'',
+        partOfSpeech:'verb',
+        example:'',
+        note:v.note||'',
+        topic:'Động từ bất quy tắc',
+        sourceFile:IRREGULAR_VERB_SOURCE,
+        type:'irregular-verb',
+        verbForms
+      });
+      DB.words.push(w);
     }else{
-      const v=items[state.index];
-      body.innerHTML=`
-        <div class="iv-card-counter">Thẻ ${state.index+1} / ${items.length}</div>
-        <div class="iv-flashcard ${state.revealed?'is-revealed':''}">
-          <div class="iv-card-kicker">V1 · NGUYÊN MẪU</div>
-          <div class="iv-card-base">${esc(v.base)}</div>
-          <div class="iv-card-prompt">${state.revealed?'Ba dạng của động từ này':'Hãy nhớ V2 và V3 trước khi xem đáp án'}</div>
-          ${state.revealed?`
-            <div class="iv-answer-grid">
-              <div class="iv-answer"><span>V2 · Quá khứ đơn</span><strong>${esc(v.past)}</strong></div>
-              <div class="iv-answer"><span>V3 · Phân từ II</span><strong>${esc(v.participle)}</strong></div>
-            </div>
-            <div class="iv-card-meaning">${esc(v.meaning)}</div>
-            ${v.note?`<div class="iv-note iv-card-note">💡 ${esc(v.note)}</div>`:''}
-          `:''}
-          <div class="iv-card-actions">
-            <button class="btn ghost" type="button" id="ivSpeakBase">🔊 Nghe V1</button>
-            ${state.revealed?`<button class="btn ghost" type="button" id="ivSpeakAll">🔊 Nghe cả 3 dạng</button>`:`<button class="btn" type="button" id="ivReveal">Hiện đáp án</button>`}
-          </div>
-        </div>
-        <div class="iv-card-nav">
-          <button class="btn ghost" type="button" id="ivPrev" ${state.index===0?'disabled':''}>← Trước</button>
-          <button class="btn ghost" type="button" id="ivShuffle">🎲 Ngẫu nhiên</button>
-          <button class="btn" type="button" id="ivNext" ${state.index===items.length-1?'disabled':''}>Tiếp →</button>
-        </div>
-      `;
-      body.querySelector('#ivSpeakBase').onclick=()=>speak(v.base);
-      const reveal=body.querySelector('#ivReveal');
-      if(reveal) reveal.onclick=()=>{state.revealed=true;renderBody();};
-      const speakAll=body.querySelector('#ivSpeakAll');
-      if(speakAll) speakAll.onclick=()=>speak(v.base+', '+v.past+', '+v.participle);
-      body.querySelector('#ivPrev').onclick=()=>{if(state.index>0){state.index--;state.revealed=false;renderBody();}};
-      body.querySelector('#ivNext').onclick=()=>{if(state.index<items.length-1){state.index++;state.revealed=false;renderBody();}};
-      body.querySelector('#ivShuffle').onclick=()=>{state.index=Math.floor(Math.random()*items.length);state.revealed=false;renderBody();};
+      w.word=v.base;
+      w.meaning=v.meaning;
+      w.partOfSpeech='verb';
+      w.note=v.note||'';
+      w.topic='Động từ bất quy tắc';
+      w.sourceFile=IRREGULAR_VERB_SOURCE;
+      w.type='irregular-verb';
+      w.verbForms=verbForms;
     }
+    pool.push(w);
+  });
+  DB.sources[IRREGULAR_VERB_SOURCE]=Object.assign({},DB.sources[IRREGULAR_VERB_SOURCE]||{},{count:pool.length,enabled:true,kind:'irregular-verb-set'});
+  save();
+  return pool;
+}
+
+function regularWordBackHTML(w){
+  let out='';
+  if(reverseCards){
+    out+='<div class="meaning">'+esc(w.word)+'</div>';
+    if(w.pronunciation) out+='<div class="ipa">'+esc(w.pronunciation)+'</div>';
+    out+='<div class="note">Nghĩa: '+esc(w.meaning)+'</div>';
+  }else{
+    out+='<div class="meaning">'+esc(w.meaning)+'</div>';
   }
-  search.addEventListener('input',()=>{state.query=search.value;state.index=0;state.revealed=false;renderBody();});
-  tabs.forEach(btn=>btn.addEventListener('click',()=>setMode(btn.dataset.ivMode)));
-  renderBody();
+  if(w.partOfSpeech) out+='<div class="pos">'+esc(w.partOfSpeech)+'</div>';
+  if(w.example) out+='<div class="example">“'+esc(w.example)+'”</div>';
+  if(w.note) out+='<div class="note">📝 '+esc(w.note)+'</div>';
+  return out;
+}
+
+function irregularVerbBackHTML(w){
+  const forms=w.verbForms||{};
+  return '<div class="irregular-forms">'+
+    '<div class="irregular-form"><span>V2 · Quá khứ đơn</span><strong>'+esc(forms.past||'—')+'</strong></div>'+
+    '<div class="irregular-form"><span>V3 · Quá khứ phân từ</span><strong>'+esc(forms.participle||'—')+'</strong></div>'+
+    '</div><div class="meaning">'+esc(w.meaning)+'</div>'+
+    (w.note?'<div class="note irregular-note">💡 '+esc(w.note)+'</div>':'');
 }
 
 /* ==================================================================
@@ -1195,30 +1101,28 @@ function gradFor(id){
 
 function slideHTML(w,idx){
   const fav = w.favorite ? '⭐' : '☆';
-  return `<section class="slide${reverseCards?' reverse-mode':''}" data-idx="${idx}" data-id="${esc(w.id)}">
+  const irregular = w.type==='irregular-verb' && !!w.verbForms;
+  return `<section class="slide${reverseCards&&!irregular?' reverse-mode':''}" data-idx="${idx}" data-id="${esc(w.id)}">
     <div class="slide-bg" style="background:${gradFor(w.id)}"></div>
 
     <div class="slide-meta">
       ${w.topic?`<span class="pill">🏷 ${esc(w.topic)}</span>`:''}
-      <span class="pill">${w.sourceFile?'📂 '+esc(w.sourceFile):''}</span>
+      <span class="pill">${w.sourceFile?'📂 '+esc(sourceLabel(w.sourceFile)):''}</span>
       <span class="pill">${idx+1} / ${learnQueue.length}</span>
     </div>
 
     <div class="slide-inner">
       <div class="card-stack">
         <div class="word-block">
-          <div class="big-word">${esc(reverseCards ? w.meaning : w.word)}</div>
-          <div class="ipa">${esc(reverseCards ? 'Đoán từ tiếng Anh' : (w.pronunciation||''))}</div>
+          <div class="big-word">${esc(irregular ? w.verbForms.base : (reverseCards ? w.meaning : w.word))}</div>
+          <div class="ipa">${esc(irregular ? 'V1 · Nguyên mẫu' : (reverseCards ? 'Đoán từ tiếng Anh' : (w.pronunciation||'')))}</div>
         </div>
         <div class="detail detail-front">
-          <div class="tap-hint">${reverseCards?'👆 Chạm để xem từ tiếng Anh':'👆 Chạm để xem nghĩa'}</div>
+          <div class="tap-hint">${irregular?'👆 Chạm để xem V2, V3 và nghĩa':(reverseCards?'👆 Chạm để xem từ tiếng Anh':'👆 Chạm để xem nghĩa')}</div>
         </div>
         <div class="detail detail-back">
           <div class="divider"></div>
-          ${reverseCards?`<div class="meaning">${esc(w.word)}</div>${w.pronunciation?`<div class="ipa">${esc(w.pronunciation)}</div>`:''}<div class="note">Nghĩa: ${esc(w.meaning)}</div>`:`<div class="meaning">${esc(w.meaning)}</div>`}
-          ${w.partOfSpeech?`<div class="pos">${esc(w.partOfSpeech)}</div>`:''}
-          ${w.example?`<div class="example">“${esc(w.example)}”</div>`:''}
-          ${w.note?`<div class="note">📝 ${esc(w.note)}</div>`:''}
+          ${irregular ? irregularVerbBackHTML(w) : regularWordBackHTML(w)}
         </div>
       </div>
     </div>
@@ -1453,6 +1357,7 @@ function showWordSheet(w){
   const ov=openSheet(`
     <h3>${esc(w.word)}</h3>
     <div class="s-ipa">${esc(w.pronunciation||'')}</div>
+    ${w.type==='irregular-verb'&&w.verbForms?`<div class="s-row"><span>V1 · Nguyên mẫu</span><span>${esc(w.verbForms.base)}</span></div><div class="s-row"><span>V2 · Quá khứ đơn</span><span>${esc(w.verbForms.past)}</span></div><div class="s-row"><span>V3 · Quá khứ phân từ</span><span>${esc(w.verbForms.participle)}</span></div>`:''}
     <div class="s-row"><span>Nghĩa</span><span>${esc(w.meaning)}</span></div>
     ${w.partOfSpeech?`<div class="s-row"><span>Loại từ</span><span>${esc(w.partOfSpeech)}</span></div>`:''}
     ${w.example?`<div class="s-row"><span>Ví dụ</span><span style="font-style:italic;font-weight:400">${esc(w.example)}</span></div>`:''}
@@ -1494,9 +1399,10 @@ function wordRowHTML(w){
 }
 
 function filteredWords(){
-  let list=DB.words.slice();
+  let list=wordSource==='all'
+    ? DB.words.filter(w=>w.type!=='irregular-verb')
+    : DB.words.filter(w=>w.sourceFile===wordSource);
   if(wordStatus!=='all') list=list.filter(w=>w.status===wordStatus);
-  if(wordSource!=='all') list=list.filter(w=>w.sourceFile===wordSource);
   if(wordSearch){
     const q=wordSearch.toLowerCase();
     list=list.filter(w=>[w.word,w.meaning,w.pronunciation,w.partOfSpeech].join(' ').toLowerCase().includes(q));
