@@ -1055,7 +1055,7 @@ function wordFamilyHTML(w,mode='card'){
     ['Trạng từ',forms.adverb]
   ];
   const rows=columns.map(([label,raw])=>{
-    const items=String(raw||'').split(/;\\s*/).map(x=>x.trim()).filter(Boolean);
+    const items=String(raw||'').split(/;\s*/).map(x=>x.trim()).filter(Boolean);
     if(!items.length)return '';
     return '<div class="wf-row"><div class="wf-label">'+esc(label)+'</div><div class="wf-items">'+
       items.map(item=>'<span class="wf-item">'+esc(item)+'</span>').join('')+
