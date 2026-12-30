@@ -886,6 +886,7 @@ const SOURCE_CATALOG=[
   {file:'Vocab_-_General_Vocab_-_Suitable_for_all_target_scores_2026-09-26.csv',path:'data/vocabulary-levels/Vocab_-_General_Vocab_-_Suitable_for_all_target_scores_2026-09-26.csv',label:'Từ vựng tổng quát',icon:'🌐',description:'Nền tảng phù hợp mọi mục tiêu',group:'levels'},
   {file:'Basic_Vocab_-_Recommended_for_targets_below_65_2026-09-26.csv',path:'data/vocabulary-levels/Basic_Vocab_-_Recommended_for_targets_below_65_2026-09-26.csv',label:'Từ vựng cơ bản',icon:'🌱',description:'Dành cho mục tiêu dưới 65 điểm',group:'levels'},
   {file:'Advanced_Vocab_-_Designed_for_targets_65_and_above_2026-09-26.csv',path:'data/vocabulary-levels/Advanced_Vocab_-_Designed_for_targets_65_and_above_2026-09-26.csv',label:'Từ vựng nâng cao',icon:'🚀',description:'Dành cho mục tiêu từ 65 điểm trở lên',group:'levels'},
+  {file:'Office_and_Employment_Vocabulary.csv',path:'data/topics/Office_and_Employment_Vocabulary.csv',label:'Văn phòng & việc làm',icon:'💼',description:'Tuyển dụng, công sở, nhân sự, lương thưởng và giao tiếp công việc',group:'work'},
   {file:'Phrasal_Verbs.csv',path:'data/phrases/Phrasal_Verbs.csv',label:'Cụm động từ',icon:'🔗',description:'Phrasal verbs thường gặp',group:'phrases'},
   {file:'Noun_Phrases.csv',path:'data/phrases/Noun_Phrases.csv',label:'Cụm danh từ',icon:'🧩',description:'Cụm danh từ và cách dùng',group:'phrases'}
 ];
@@ -948,6 +949,8 @@ function openTopicPicker(){
       <div class="topic-grid">${sourceCards.filter(x=>x.group==='levels'&&x.total>0).map(card).join('')||'<div class="topic-empty">Đang nạp các bộ từ vựng…</div>'}</div>
       <div class="topic-group-title">Chủ đề theo loại cụm từ</div>
       <div class="topic-grid">${sourceCards.filter(x=>x.group==='phrases'&&x.total>0).map(card).join('')||'<div class="topic-empty">Đang nạp các bộ cụm từ…</div>'}</div>
+      <div class="topic-group-title">Chủ đề văn phòng & nghề nghiệp</div>
+      <div class="topic-grid">${sourceCards.filter(x=>x.group==='work'&&x.total>0).map(card).join('')||'<div class="topic-empty">Đang nạp bộ từ văn phòng & việc làm…</div>'}</div>
       <div class="topic-group-title">Bộ học chuyên biệt</div>
       <div class="topic-grid">
         <button class="topic-card irregular-set-card" type="button" data-open-irregular-verbs>
