@@ -965,7 +965,7 @@ function openTopicPicker(){
         <button class="topic-card irregular-set-card" type="button" data-open-irregular-verbs>
           <div class="topic-card-top"><span class="topic-emoji">🔄</span><span class="topic-card-title">Động từ bất quy tắc</span></div>
           <div class="topic-card-desc">Tra riêng V1, V2, V3; nghĩa tiếng Việt và lưu ý các dạng biến thể.</div>
-          <div class="topic-card-meta">180 động từ · Bảng tra · Thẻ ôn tập</div>
+          <div class="topic-card-meta">192 động từ · Bảng tra · Thẻ ôn tập</div>
         </button>
       </div>
       ${customTopics.length?`<div class="topic-group-title">Chủ đề từ CSV đã nhập</div>
@@ -994,12 +994,12 @@ let IRREGULAR_VERBS_PROMISE=null;
 async function openIrregularVerbSet(){
   const old=document.querySelector('.sheet-overlay');
   if(old) closeSheet(old);
-  const ov=openSheet(\`
+  const ov=openSheet(`
     <div class="iv-root">
       <h3>🔄 Động từ bất quy tắc</h3>
       <div class="iv-subtitle">Bộ dữ liệu riêng V1 · V2 · V3, có nghĩa tiếng Việt và chú thích cách dùng.</div>
       <div class="iv-loading" id="ivLoading">Đang tải bộ động từ…</div>
-    </div>\`);
+    </div>`);
   try{
     if(!IRREGULAR_VERBS_DATA){
       if(!IRREGULAR_VERBS_PROMISE){
@@ -1019,7 +1019,7 @@ async function openIrregularVerbSet(){
   }catch(error){
     IRREGULAR_VERBS_PROMISE=null;
     const root=ov.querySelector('.iv-root');
-    if(root) root.innerHTML=\`<h3>🔄 Động từ bất quy tắc</h3><div class="iv-error">Không tải được bộ dữ liệu. Hãy kiểm tra file <code>data/irregular-verbs.json</code> đã được đưa lên GitHub Pages chưa.</div>\`;
+    if(root) root.innerHTML=`<h3>🔄 Động từ bất quy tắc</h3><div class="iv-error">Không tải được bộ dữ liệu. Hãy kiểm tra file <code>data/irregular-verbs.json</code> đã được đưa lên GitHub Pages chưa.</div>`;
     console.error('Irregular verbs loading failed:',error);
   }
 }
@@ -1028,11 +1028,11 @@ function mountIrregularVerbUI(root,data){
   if(!root) return;
   const verbs=data.verbs;
   const state={mode:'table',query:'',index:0,revealed:false};
-  root.innerHTML=\`
+  root.innerHTML=`
     <h3>🔄 Động từ bất quy tắc</h3>
     <div class="iv-subtitle">Học theo một cấu trúc riêng: dạng gốc, quá khứ đơn, quá khứ phân từ và nghĩa. Tìm kiếm được cả ba dạng động từ.</div>
     <div class="iv-stats">
-      <div class="iv-stat"><strong>\${verbs.length}</strong><span>động từ</span></div>
+      <div class="iv-stat"><strong>${verbs.length}</strong><span>động từ</span></div>
       <div class="iv-stat"><strong>V1</strong><span>nguyên mẫu</span></div>
       <div class="iv-stat"><strong>V2</strong><span>quá khứ đơn</span></div>
       <div class="iv-stat"><strong>V3</strong><span>quá khứ phân từ</span></div>
@@ -1045,7 +1045,7 @@ function mountIrregularVerbUI(root,data){
     </div>
     <div class="iv-result-count" id="ivResultCount"></div>
     <div id="ivBody"></div>
-  \`;
+  `;
   const search=root.querySelector('#ivSearch');
   const body=root.querySelector('#ivBody');
   const count=root.querySelector('#ivResultCount');
@@ -1064,28 +1064,28 @@ function mountIrregularVerbUI(root,data){
   }
   function renderBody(){
     const items=filteredVerbs();
-    count.textContent=\`\${items.length.toLocaleString('vi-VN')} / \${verbs.length.toLocaleString('vi-VN')} động từ\`;
+    count.textContent=`${items.length.toLocaleString('vi-VN')} / ${verbs.length.toLocaleString('vi-VN')} động từ`;
     if(!items.length){
       body.innerHTML='<div class="iv-empty">Không tìm thấy động từ phù hợp.</div>';
       return;
     }
     if(state.index>=items.length) state.index=items.length-1;
     if(state.mode==='table'){
-      body.innerHTML=\`
+      body.innerHTML=`
         <div class="iv-table-wrap">
           <table class="iv-table">
             <thead><tr><th>V1 · Nguyên mẫu</th><th>V2 · Quá khứ</th><th>V3 · Phân từ II</th><th>Nghĩa tiếng Việt</th></tr></thead>
-            <tbody>\${items.map(v=>\`
+            <tbody>${items.map(v=>`
               <tr>
-                <td><button type="button" class="iv-word-link" data-iv-study-id="\${esc(v.id)}" title="Mở thẻ ôn tập">\${esc(v.base)}</button></td>
-                <td><button type="button" class="iv-form-link" data-iv-speak="\${esc(v.past)}">\${esc(v.past)}</button></td>
-                <td><button type="button" class="iv-form-link" data-iv-speak="\${esc(v.participle)}">\${esc(v.participle)}</button></td>
-                <td><div class="iv-meaning">\${esc(v.meaning)}</div>\${v.note?\`<div class="iv-note">\${esc(v.note)}</div>\`:''}</td>
-              </tr>\`).join('')}</tbody>
+                <td><button type="button" class="iv-word-link" data-iv-study-id="${esc(v.id)}" title="Mở thẻ ôn tập">${esc(v.base)}</button></td>
+                <td><button type="button" class="iv-form-link" data-iv-speak="${esc(v.past)}">${esc(v.past)}</button></td>
+                <td><button type="button" class="iv-form-link" data-iv-speak="${esc(v.participle)}">${esc(v.participle)}</button></td>
+                <td><div class="iv-meaning">${esc(v.meaning)}</div>${v.note?`<div class="iv-note">${esc(v.note)}</div>`:''}</td>
+              </tr>`).join('')}</tbody>
           </table>
         </div>
         <div class="iv-table-foot">Chạm vào V1 để mở thẻ ôn tập; chạm vào dạng V2/V3 để nghe phát âm.</div>
-      \`;
+      `;
       body.querySelectorAll('[data-iv-speak]').forEach(btn=>btn.addEventListener('click',()=>speak(btn.dataset.ivSpeak)));
       body.querySelectorAll('[data-iv-study-id]').forEach(btn=>btn.addEventListener('click',()=>{
         const found=items.findIndex(v=>v.id===btn.dataset.ivStudyId);
@@ -1094,31 +1094,31 @@ function mountIrregularVerbUI(root,data){
       }));
     }else{
       const v=items[state.index];
-      body.innerHTML=\`
-        <div class="iv-card-counter">Thẻ \${state.index+1} / \${items.length}</div>
-        <div class="iv-flashcard \${state.revealed?'is-revealed':''}">
+      body.innerHTML=`
+        <div class="iv-card-counter">Thẻ ${state.index+1} / ${items.length}</div>
+        <div class="iv-flashcard ${state.revealed?'is-revealed':''}">
           <div class="iv-card-kicker">V1 · NGUYÊN MẪU</div>
-          <div class="iv-card-base">\${esc(v.base)}</div>
-          <div class="iv-card-prompt">\${state.revealed?'Ba dạng của động từ này':'Hãy nhớ V2 và V3 trước khi xem đáp án'}</div>
-          \${state.revealed?\`
+          <div class="iv-card-base">${esc(v.base)}</div>
+          <div class="iv-card-prompt">${state.revealed?'Ba dạng của động từ này':'Hãy nhớ V2 và V3 trước khi xem đáp án'}</div>
+          ${state.revealed?`
             <div class="iv-answer-grid">
-              <div class="iv-answer"><span>V2 · Quá khứ đơn</span><strong>\${esc(v.past)}</strong></div>
-              <div class="iv-answer"><span>V3 · Phân từ II</span><strong>\${esc(v.participle)}</strong></div>
+              <div class="iv-answer"><span>V2 · Quá khứ đơn</span><strong>${esc(v.past)}</strong></div>
+              <div class="iv-answer"><span>V3 · Phân từ II</span><strong>${esc(v.participle)}</strong></div>
             </div>
-            <div class="iv-card-meaning">\${esc(v.meaning)}</div>
-            \${v.note?\`<div class="iv-note iv-card-note">💡 \${esc(v.note)}</div>\`:''}
-          \`:''}
+            <div class="iv-card-meaning">${esc(v.meaning)}</div>
+            ${v.note?`<div class="iv-note iv-card-note">💡 ${esc(v.note)}</div>`:''}
+          `:''}
           <div class="iv-card-actions">
             <button class="btn ghost" type="button" id="ivSpeakBase">🔊 Nghe V1</button>
-            \${state.revealed?\`<button class="btn ghost" type="button" id="ivSpeakAll">🔊 Nghe cả 3 dạng</button>\`:\`<button class="btn" type="button" id="ivReveal">Hiện đáp án</button>\`}
+            ${state.revealed?`<button class="btn ghost" type="button" id="ivSpeakAll">🔊 Nghe cả 3 dạng</button>`:`<button class="btn" type="button" id="ivReveal">Hiện đáp án</button>`}
           </div>
         </div>
         <div class="iv-card-nav">
-          <button class="btn ghost" type="button" id="ivPrev" \${state.index===0?'disabled':''}>← Trước</button>
+          <button class="btn ghost" type="button" id="ivPrev" ${state.index===0?'disabled':''}>← Trước</button>
           <button class="btn ghost" type="button" id="ivShuffle">🎲 Ngẫu nhiên</button>
-          <button class="btn" type="button" id="ivNext" \${state.index===items.length-1?'disabled':''}>Tiếp →</button>
+          <button class="btn" type="button" id="ivNext" ${state.index===items.length-1?'disabled':''}>Tiếp →</button>
         </div>
-      \`;
+      `;
       body.querySelector('#ivSpeakBase').onclick=()=>speak(v.base);
       const reveal=body.querySelector('#ivReveal');
       if(reveal) reveal.onclick=()=>{state.revealed=true;renderBody();};
